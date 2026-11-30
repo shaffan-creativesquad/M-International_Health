@@ -38,11 +38,11 @@ export function ProofStrip() {
     <section className="strip" aria-label="What M offers">
       <div className="container">
         <ul>
-          <li>Business concierge</li>
-          <li>Lifestyle experiences</li>
-          <li>Healthcare coordination</li>
           <li>Dedicated bilingual coordinator</li>
+          <li>Interpreter support</li>
+          <li>Licensed partner providers</li>
           <li>Five-star travel and stay</li>
+          <li>Clear service plan and estimated costs before you travel</li>
         </ul>
       </div>
     </section>
