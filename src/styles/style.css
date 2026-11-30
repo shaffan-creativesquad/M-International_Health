@@ -34,7 +34,7 @@ p{margin:0 0 1em}
 .bg-sand{background:var(--sand)}
 .dark{background:var(--ink);color:var(--ivory)}
 .dark p,.dark li{color:var(--mist)}
-.dark .check-list li{color:var(--ivory)}
+.dark .check-list li{color:var(--ink)}
 .eyebrow{display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--jade);margin-bottom:14px}
 .dark .eyebrow{color:var(--jade-bright)}
 .lead{font-size:1.18rem;color:var(--body);max-width:640px}
