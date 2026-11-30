@@ -8,7 +8,7 @@ export default function Footer() {
         <div className="footer-grid">
           <div>
             <Link className="brand" to="/">
-              <img src="/assets/img/footer-logo.jpeg" alt="M Global Health, Inc." className="logo-img" />
+              <img src="/assets/img/footer.png" alt="M Global Health, Inc." className="logo-img" />
             </Link>
             <p className="footer-about">
               Your private concierge in China — Business, Lifestyle and Health — with a dedicated bilingual

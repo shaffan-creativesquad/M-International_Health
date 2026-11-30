@@ -1,79 +1,47 @@
-I’ve reviewed the latest website update. Overall, this version is moving in a much better direction. The design feels cleaner and more premium, and I can see that you’ve incorporated several of my previous requests, especially the five-star accommodation, private transportation, airport pickup and bilingual coordination.
+Thank you. I’ve reviewed the updated website carefully.
 
-There are still a few important changes I’d like us to make before we consider the website final.
+The overall visual direction is much better, and I’d like to keep the current design system, layout style, colors, typography, and the Shenzhen Premium Health Journey section.
 
-1. Please make the travel and health journey side of M much more visible.
+However, there is one important brand issue that still needs to be corrected.
 
-At the moment, the website still feels primarily like a medical coordination website. M is also developing premium China Health Journeys that combine travel, wellness and healthcare experiences.
+M is no longer positioned only as an international healthcare navigation or medical travel company.
 
-Our first confirmed short-trip product will be:
+Our current positioning is:
 
-SHENZHEN PREMIUM HEALTH JOURNEY
-5 Days / 4 Nights
-Small Group: 4–6 Guests
-$2,999 per person
+M Global Health
+Your Private Concierge in China.
 
-The experience includes five-star accommodation, private transportation, an English-speaking guide, Shenzhen travel experiences, dedicated bilingual coordination, plus a complimentary premium health checkup and a complimentary traditional Chinese wellness experience.
+Business · Lifestyle · Health
 
-This should become a featured product under the Care Trips / Health Journeys section, with strong Shenzhen travel imagery and a clear CTA.
+The website still presents M primarily as a healthcare/patient coordination company throughout the homepage, including the hero section, Why Choose M, How It Works, FAQ, CTA and footer.
 
-2. Please restructure the current “Care Trips” section.
+Please keep the medical services and the Shenzhen Health Journey, but reposition them as one part of the broader M concierge offering.
 
-At the moment, Medical Second Opinion and Cross-Border Medical Coordination appear under or very close to Care Trips. These are medical coordination services, not travel products.
+The homepage should clearly introduce three pillars:
 
-I’d like the structure to be clearer:
+Business — curated business visits, industry connections and executive experiences.
 
-HEALTH JOURNEYS
+Lifestyle — private travel, local experiences, hotels, transportation and concierge.
 
-- Shenzhen Premium Health Journey — 5 Days / 4 Nights — $2,999
+Health — executive health checkups, dental, wellness and medical coordination.
 
-MEDICAL SERVICES
+A few specific changes are also required:
 
-- Medical Second Opinion
-- Cross-Border Medical Coordination
-- Complex Case Coordination
+1. Please replace all old “M International Medical” logos with M Global Health branding.
 
-This will make it much easier for customers to understand what M actually offers.
+2. The homepage hero should lead with “Your Private Concierge in China,” rather than positioning M primarily around medical travel.
 
-3. Please increase the travel and destination experience throughout the website.
+3. Please add Business as a clear service category on the homepage.
 
-We need more premium visual storytelling: Shenzhen skyline, modern China, five-star hotels, private transportation, local experiences, wellness and healthcare.
+4. Please broaden the Why Choose M and Concierge sections beyond clinics and medical appointments.
 
-The website should make people feel:
-“I want to experience China, and I can take care of my health at the same time.”
+5. Please expand the FAQ to include Business, Lifestyle and general concierge services, while keeping the medical FAQs.
 
-Please reduce the reliance on Shanghai imagery. Shenzhen should have a strong presence because it is our first Health Journey destination.
+6. Please REMOVE the Corona residential address from the website immediately. This is a private residential address and must not be publicly displayed.
 
-4. Please reduce repetitive text and use more visual storytelling.
+The $2,999 Shenzhen Premium Health Journey section can remain. I like the direction of that section.
 
-Some sections currently repeat similar medical coordination information and contain large blocks of text. Where possible, please use stronger imagery, shorter copy, clear benefits and CTAs instead.
+The goal is not to redesign the entire website again. Please keep the current visual framework and update the brand positioning and content architecture so the website accurately represents what M is today:
 
-5. Please strengthen the Concierge section visually.
-
-The “Five-star, from arrival to departure” direction is good. I’d like this section to feel much more premium visually, supported by images representing:
-
-- Private Airport Pickup
-- Five-Star Accommodation
-- Private Transportation
-- Dedicated Bilingual Coordination
-
-6. Please also correct the brand naming across the website.
-
-Our legal company name is:
-
-M Global Health, Inc.
-
-Our customer-facing brand should be:
-
-M Global Health, Inc.
-
-Tagline:
-
-Travel China. Return Healthier.
-
-Please replace “M International Medical” in the logo/website presentation so the brand name is consistent throughout the website.
-
-Overall, I like the direction of the new design. I don’t want to redesign everything again — I want us to build on what is already working, but make the product offering much clearer and make the website feel like a premium China health journey brand, not only a medical coordination service.
-
-Please confirm that these changes are clear and let me know when I can review the next version.
-
+M — Your Private Concierge in China.
+Business · Lifestyle · Health.

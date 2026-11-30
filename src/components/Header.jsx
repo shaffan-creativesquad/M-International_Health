@@ -70,7 +70,7 @@ export default function Header() {
       <header className="site-header" ref={headerRef}>
         <div className="container header-inner">
           <Link className="brand" to="/" aria-label="M Global Health, Inc. home">
-            <LogoMark />
+            <img src="/assets/img/main-logo.png" alt="M Global Health, Inc." className="logo-img" />
           </Link>
           <button
             className="menu-toggle"
