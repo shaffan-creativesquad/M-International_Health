@@ -100,7 +100,7 @@ export default function Home() {
             </div>
           </div>
           <img
-            src="/assets/img/1.jpeg"
+            src="/assets/img/Hero.jpg.jpeg"
             alt="Premium China health journey"
             className="hero-banner-img"
           />
@@ -172,7 +172,7 @@ export default function Home() {
             </div>
           </div>
           <img
-            src="/assets/img/2.jpeg"
+            src="/assets/img/2.jpg.jpeg"
             alt="Executive business visit in China"
             className="section-img"
           />
@@ -183,7 +183,7 @@ export default function Home() {
       <section className="section">
         <div className="container split">
           <img
-            src="/assets/img/3.jpeg"
+            src="/assets/img/3.jpg.jpeg"
             alt="Private travel and lifestyle experiences in China"
             className="section-img"
           />
@@ -227,7 +227,7 @@ export default function Home() {
           </div>
           <div className="split" style={{ alignItems: 'start', gap: '48px' }}>
             <img
-              src="/assets/img/4.jpeg"
+              src="/assets/img/4.jpg.jpeg"
               alt="Shenzhen city skyline at night"
               className="section-img"
             />
@@ -392,7 +392,7 @@ export default function Home() {
             </div>
           </div>
           <img
-            src="/assets/img/1.jpeg"
+            src="/assets/img/6.jpg.jpeg"
             alt="Private arrival and concierge service in China"
             className="section-img"
           />
