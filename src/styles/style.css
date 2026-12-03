@@ -62,10 +62,10 @@ p{margin:0 0 1em}
 
 /* Header */
 .site-header{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-.header-inner{display:flex;align-items:center;justify-content:space-between;gap:24px;height:80px}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:24px;height:96px}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink)}
 .brand svg{width:44px;height:44px;flex:none}
-.brand .logo-img{height:80px;width:auto;flex:none;object-fit:contain;border-radius:8px}
+.brand .logo-img{height:96px;width:auto;flex:none;object-fit:contain;border-radius:8px}
 .brand-name{font-weight:700;font-size:1.12rem;line-height:1.05}
 .brand-name small{display:block;font-size:.66rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--jade);margin-top:4px}
 .nav{display:flex;align-items:center;gap:6px}
@@ -244,7 +244,7 @@ p{margin:0 0 1em}
   .nav>ul,.nav .btn{display:none}
   .nav{display:none}
   .menu-toggle{display:block}
-  .nav.open{position:absolute;top:80px;left:0;right:0;background:var(--ink);border-bottom:1px solid var(--ink-3);box-shadow:var(--shadow);padding:16px 24px 24px;display:block;max-height:calc(100vh - 80px);overflow-y:auto}
+  .nav.open{position:absolute;top:96px;left:0;right:0;background:var(--ink);border-bottom:1px solid var(--ink-3);box-shadow:var(--shadow);padding:16px 24px 24px;display:block;max-height:calc(100vh - 96px);overflow-y:auto}
   .nav.open>ul{display:flex;flex-direction:column;align-items:stretch;gap:2px}
   .nav.open .nav-link{color:var(--ivory)!important}
   .nav.open .btn{display:flex;margin:14px 0 0}
@@ -276,7 +276,7 @@ p{margin:0 0 1em}
   .tl-item{grid-template-columns:56px 1fr;gap:18px}
   .tl-num{width:56px;height:56px;font-size:1.35rem}
   .itinerary li{grid-template-columns:76px 1fr}
-  .brand .logo-img{height:80px}
+  .brand .logo-img{height:96px}
   .section-head{margin-bottom:32px}
   .cookie{left:0;right:0;bottom:0;border-radius:var(--radius) var(--radius) 0 0}
   .page-hero .section-img{min-height:0;max-height:280px}
