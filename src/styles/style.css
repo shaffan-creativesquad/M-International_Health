@@ -276,7 +276,7 @@ p{margin:0 0 1em}
   .tl-item{grid-template-columns:56px 1fr;gap:18px}
   .tl-num{width:56px;height:56px;font-size:1.35rem}
   .itinerary li{grid-template-columns:76px 1fr}
-  .brand .logo-img{height:72px}
+  .brand .logo-img{height:80px}
   .section-head{margin-bottom:32px}
   .cookie{left:0;right:0;bottom:0;border-radius:var(--radius) var(--radius) 0 0}
   .page-hero .section-img{min-height:0;max-height:280px}
