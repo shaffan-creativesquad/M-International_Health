@@ -246,7 +246,7 @@ p{margin:0 0 1em}
   .menu-toggle{display:block}
   .nav.open{position:absolute;top:80px;left:0;right:0;background:var(--ink);border-bottom:1px solid var(--ink-3);box-shadow:var(--shadow);padding:16px 24px 24px;display:block;max-height:calc(100vh - 80px);overflow-y:auto}
   .nav.open>ul{display:flex;flex-direction:column;align-items:stretch;gap:2px}
-  .nav.open .nav-link{color:var(--ivory)}
+  .nav.open .nav-link{color:var(--ivory)!important}
   .nav.open .btn{display:flex;margin:14px 0 0}
   .nav.open .submenu{position:static;display:none;box-shadow:none;border:0;background:transparent;padding:0 0 0 12px;margin:0}
   .nav.open .has-menu.open .submenu{display:block}
