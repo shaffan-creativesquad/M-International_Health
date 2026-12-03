@@ -34,15 +34,25 @@ export function Cta({
 }
 
 export function ProofStrip() {
+  const items = [
+    'Dedicated bilingual coordinator',
+    'Interpreter support',
+    'Licensed partner providers',
+    'Five-star travel and stay',
+    'Clear service plan and estimated costs before you travel',
+  ]
   return (
     <section className="strip" aria-label="What M offers">
-      <div className="container">
+      <div className="strip-inner">
         <ul>
-          <li>Dedicated bilingual coordinator</li>
-          <li>Interpreter support</li>
-          <li>Licensed partner providers</li>
-          <li>Five-star travel and stay</li>
-          <li>Clear service plan and estimated costs before you travel</li>
+          {items.map((item) => (
+            <li key={item}>{item}</li>
+          ))}
+        </ul>
+        <ul aria-hidden="true">
+          {items.map((item) => (
+            <li key={item}>{item}</li>
+          ))}
         </ul>
       </div>
     </section>
