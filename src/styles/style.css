@@ -55,6 +55,7 @@ p{margin:0 0 1em}
 .dark .btn.ghost{color:var(--ivory);border-color:var(--ivory)}
 .dark .btn.ghost:hover{background:var(--ivory);color:var(--ink)}
 .btn-row{display:flex;flex-wrap:wrap;gap:14px;margin-top:32px}
+.center .btn-row{justify-content:center}
 .link-arrow{font-weight:700;color:var(--red);text-decoration:none}
 .link-arrow:hover{text-decoration:underline}
 :focus-visible{outline:3px solid var(--jade-bright);outline-offset:3px}
@@ -252,6 +253,8 @@ p{margin:0 0 1em}
   .nav.open .submenu a{color:var(--ivory)}
   .nav.open .submenu small{color:var(--mist)}
   .nav.open .submenu a:hover{background:var(--ink-2)}
+  .nav.open .submenu a.active,.nav.open .submenu a[aria-current="page"]{background:rgba(255,255,255,.18);border-radius:10px}
+  .nav.open .nav-link.active,.nav.open .nav-link[aria-current="page"]{background:rgba(255,255,255,.15);border-radius:10px}
   .menu-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(8px) rotate(45deg)}
   .menu-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
   .menu-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
@@ -273,6 +276,10 @@ p{margin:0 0 1em}
   .tl-item{grid-template-columns:56px 1fr;gap:18px}
   .tl-num{width:56px;height:56px;font-size:1.35rem}
   .itinerary li{grid-template-columns:76px 1fr}
+  .brand .logo-img{height:56px}
+  .section-head{margin-bottom:32px}
+  .cookie{left:0;right:0;bottom:0;border-radius:var(--radius) var(--radius) 0 0}
+  .page-hero .section-img{min-height:0;max-height:280px}
   .trust-row{flex-direction:column;gap:10px;margin-top:28px}
   .strip-inner{max-width:none;padding:0;animation:strip-scroll 20s linear infinite}
   .strip-inner ul{min-width:100vw;padding:14px 24px;flex:none;justify-content:space-around}
