@@ -19,9 +19,10 @@ export default function About() {
               Your private concierge <em>in China.</em>
             </h1>
             <p className="lead">
-              M Global Health, Inc. is a private concierge for discerning visitors to China. We arrange
-              executive business connections, premium lifestyle experiences and world-class healthcare —
-              Business, Lifestyle and Health — with a dedicated bilingual team at every step.
+              M Global Health is a private concierge for international guests in China covering Business,
+              Lifestyle and Health. We arrange curated business visits, private travel and hotels, transport,
+              and coordinate health services from executive health checks through to second opinions. We have
+              a dedicated bilingual coordinator with you the whole way through.
             </p>
           </div>
           <img
@@ -42,8 +43,8 @@ export default function About() {
           <div className="grid-4">
             <div className="card">
               <div className="step-num">01</div>
-              <h3>Guest First</h3>
-              <p>Every plan is shaped around your goals, priorities and comfort.</p>
+              <h3>You First</h3>
+              <p>Every plan is shaped around your goals, your schedule and your comfort.</p>
             </div>
             <div className="card">
               <div className="step-num">02</div>
@@ -53,19 +54,19 @@ export default function About() {
             <div className="card">
               <div className="step-num">03</div>
               <h3>Trusted Partners</h3>
-              <p>Licensed providers and carefully chosen travel partners.</p>
+              <p>Carefully chosen local partners for business, travel and stays, and licensed providers for health services.</p>
             </div>
             <div className="card">
               <div className="step-num">04</div>
               <h3>Always by Your Side</h3>
-              <p>Dedicated bilingual concierge support, start to finish.</p>
+              <p>A dedicated bilingual coordinator, from arrival to departure.</p>
             </div>
           </div>
         </div>
       </section>
       <Cta
-        title="Ready for your private China experience?"
-        text="Talk to our concierge team about Business, Lifestyle or Health. We reply within one business day."
+        title="Ready to plan your time in China?"
+        text="Business, lifestyle or health: book a free consultation and the M team will take it from there. We get back to you within one business day."
       />
     </>
   )

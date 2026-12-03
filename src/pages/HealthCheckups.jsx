@@ -32,7 +32,7 @@ export default function HealthCheckups() {
             <Link className="btn" to="/free-consultation">
               Find the Right Checkup
             </Link>
-            <Link className="btn ghost" to="/travel-health-checkup">
+            <Link className="btn ghost" to="/medical-second-opinion">
               Get a second opinion
             </Link>
           </div>

@@ -17,7 +17,7 @@ const NAV = [
     label: 'Medical Services',
     items: [
       {
-        to: '/travel-health-checkup',
+        to: '/medical-second-opinion',
         title: 'Medical Second Opinion',
         desc: 'Written specialist opinion, no travel needed',
       },

@@ -6,27 +6,27 @@ import { Icon } from '../components/Icons'
 const faqItems = [
   [
     'Is this an online specialist medical consultation?',
-    "It's a written, records-based opinion. You request a specialist second opinion online, and you get the specialist's written response (no video or phone call).",
+    "It's a written, records-based opinion. You request a specialist second opinion online and receive the specialist's written response, with no video or phone call.",
   ],
   [
     "Can I get a second opinion on treatment plan options I've already been offered?",
-    "Yes. Let us know what you've been offered and what your decision is about. A specialist will then go through your treatment plan questions against your records.",
+    "Yes. Tell us what you've been offered and the decision you're facing. A specialist will then review your treatment plan questions against your records.",
   ],
   [
-    'Can I get a second opinion for medical diagnosis?',
-    'Yes. If you already have a diagnosis, then a specialist in China will look at your records and give you a written opinion.',
+    'Can I get a second opinion for a medical diagnosis?',
+    'Yes. If you already have a diagnosis, a specialist in China will review your records and give you a written opinion.',
   ],
   [
     'Is this a medical consultation with Chinese doctors?',
-    'This is a written review by a qualified specialist in China based on your records. An online medical specialist opinion is essentially your own records being reviewed by an expert, with you not having to travel or attend a face-to-face appointment.',
+    "Not a live consultation. It's a written review by a qualified specialist in China, based on your records. The specialist reviews your existing records and gives you a written opinion, with no travel, video call or face-to-face appointment.",
   ],
   [
     'How is M different from other medical second opinion services?',
-    'We deal with the bits that normally hold up a cross-border case (the record organisation, the translation assessment and getting your case to the right specialist). You get an expert medical opinion online without having to do any of that yourself.',
+    'We take care of the bits that normally hold up a cross-border case: getting your records in order, assessing your translation requirements and getting your case to the right expert. You get an expert medical opinion online without having to do any of that yourself.',
   ],
   [
     'Is this the same as an online doctor second opinion?',
-    "It's the same, just written up based on your records and carried out by a qualified professional who will look at your existing records. We'll work around those.",
+    "It works in a similar way, but there's no live call. A qualified specialist reviews your existing records and gives you a written opinion.",
   ],
 ]
 
@@ -36,22 +36,22 @@ export default function TravelHealthCheckup() {
       <Seo
         title="Medical Second Opinion from China | M Global Health, Inc."
         description="Get a written medical second opinion from a specialist in China. Records-based, no travel required. M Global Health, Inc. organises your records and coordinates the opinion."
-        path="/travel-health-checkup"
+        path="/medical-second-opinion"
       />
 
       <section className="page-hero lattice">
         <div className="container split wide-left">
           <div>
-            <Crumbs items={[['Treatment', null], ['Medical Second Opinion', null]]} />
-            <span className="eyebrow">Medical second opinion | No travel required</span>
+            <Crumbs items={[['Health', null], ['Medical Second Opinion', null]]} />
+            <span className="eyebrow">Health | Medical Second Opinion | No travel required</span>
             <h1>
               Your online medical second opinion,{' '}
               <em>from a specialist in China.</em>
             </h1>
             <p className="lead">
-              You already have a diagnosis or treatment plan. We organise your records, assess what needs
-              translating, and coordinate a written medical second opinion from a specialist in China.
-              Everything is based on your records so that you can stay at home.
+              You already have a diagnosis or treatment plan. We organise your records, assess what
+              needs translating, and coordinate a written medical second opinion from a specialist in
+              China. Everything is based on your records, so you can stay at home.
             </p>
             <div className="trust-row">
               <span>
@@ -102,11 +102,11 @@ export default function TravelHealthCheckup() {
             <div>
               <div className="step-num">04</div>
               <h3>Written opinion delivered</h3>
-              <p>We coordinate your second opinion with doctors in China and provide a written response.</p>
+              <p>We coordinate your second opinion with a specialist in China and send you a written response.</p>
             </div>
           </div>
           <p className="form-note" style={{ textAlign: 'center', marginTop: '20px' }}>
-            Timing depends on your records and the specialty involved.
+            Timing depends on your records and the speciality involved.
           </p>
         </div>
       </section>
@@ -137,13 +137,13 @@ export default function TravelHealthCheckup() {
             </div>
             <div className="card">
               <Icon variant="red" />
-              <h3>Specialty Direction</h3>
-              <p>We send your case to the right specialty for review by a medical specialist in China.</p>
+              <h3>Speciality Direction</h3>
+              <p>We send your case to the right speciality for review by a medical specialist in China.</p>
             </div>
             <div className="card">
               <Icon variant="red" />
               <h3>Written Opinion</h3>
-              <p>Delivered in writing so that you can share it with your own doctor.</p>
+              <p>Delivered in writing, so you can share it with your own doctor.</p>
             </div>
             <div className="card">
               <Icon variant="red" />
@@ -165,15 +165,16 @@ export default function TravelHealthCheckup() {
               Reassurance from <em>a specialist in China.</em>
             </h2>
             <p className="lead">
-              An international medical second opinion gives you the view of an international medical specialist
-              working in a different healthcare system. A China medical second opinion brings that perspective
-              to you in writing rather than requiring you to travel there to see the specialist.
+              An international medical second opinion gives you the view of a specialist in a different
+              healthcare system. A China medical second opinion brings that perspective to you in writing,
+              with no need to travel. It's one of the components of M's Health pillar. If you later decide
+              to visit China for care, business or travel, the same team can coordinate your whole trip.
             </p>
           </div>
           <ul className="check-list">
             <li>A medical expert second opinion based on your existing records</li>
             <li>Records organised so the specialist can read them properly</li>
-            <li>Confirm translation needs before anything is translated</li>
+            <li>Translation needs confirmed before anything is translated</li>
             <li>Scope and fees confirmed in writing before work begins</li>
           </ul>
         </div>
@@ -182,10 +183,10 @@ export default function TravelHealthCheckup() {
       <section className="section tight">
         <div className="container">
           <div className="notice gold">
-            M Global Health, Inc. manages the process. We are not a medical provider, and we do not diagnose
-            or make any treatment recommendations. A qualified medical professional will provide the written
-            opinion. A second opinion is not a substitute for the care you would normally receive from your own
-            doctor.
+            M Global Health manages the process. We are not a medical provider, and we do not diagnose
+            or make treatment recommendations. A qualified medical professional provides the written
+            opinion. A second opinion is not a substitute for the care you would normally receive from
+            your own doctor.
           </div>
         </div>
       </section>

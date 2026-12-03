@@ -8,10 +8,10 @@ const SCHEMA = [
     mainEntity: [
       {
         '@type': 'Question',
-        name: 'Does M provide medical treatment?',
+        name: 'What does M do?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'No. For health services, M is a coordination and concierge service. Licensed healthcare professionals and medical institutions make all medical decisions and provide all treatment.',
+          text: 'M Global Health is your private concierge in China, covering Business, Lifestyle and Health. We arrange curated business visits, private travel, hotels and transport, and coordinate health services, with a dedicated bilingual coordinator from arrival to departure.',
         },
       },
       {
@@ -19,7 +19,7 @@ const SCHEMA = [
         name: 'What is the free consultation?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: "It's a care coordination call about your goals, dates, and options. It isn't a medical consultation or diagnosis. It helps us understand your needs and recommend the right next step.",
+          text: "It's a planning call about your goals, dates and options. It isn't a medical consultation or diagnosis. It helps us understand what you need and recommend the right next step.",
         },
       },
       {
@@ -27,12 +27,12 @@ const SCHEMA = [
         name: 'Which countries do you serve?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: "We support international patients from around the world seeking medical care in China, whether that's a written second opinion from home or a coordinated trip to China.",
+          text: "We cater to international visitors from all over the world, whether you're in China for business, for leisure or for care. We'll also provide you with a written second opinion from back home if required.",
         },
       },
       {
         '@type': 'Question',
-        name: 'Can I get a second opinion without traveling?',
+        name: 'Can I get a second opinion without travelling?',
         acceptedAnswer: {
           '@type': 'Answer',
           text: "Yes. Our online medical second opinion is a written, records-based review by a specialist in China. There's no travel and no video visit, and you can share the written opinion with your own doctor.",
@@ -43,7 +43,7 @@ const SCHEMA = [
         name: 'Do I need a visa to visit China?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'Entry rules will vary according to your nationality and the purpose of your visit, and they are subject to change. Always check the most up-to-date requirements with the Chinese Embassy in your country before traveling to China.',
+          text: 'Entry rules differ by nationality and by the purpose of your visit, and they are subject to change. Always check the latest requirements with the Chinese Embassy in your country prior to travelling.',
         },
       },
       {
@@ -51,15 +51,7 @@ const SCHEMA = [
         name: 'Will someone speak English with me?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'Yes, we have a dedicated bilingual coordinator to support you throughout your trip, and we will have professional medical interpreting arranged for you for any appointments where that is required.',
-        },
-      },
-      {
-        '@type': 'Question',
-        name: 'Can a family member travel with me?',
-        acceptedAnswer: {
-          '@type': 'Answer',
-          text: "Yes. Our concierge can look after your companion's stay as well as yours, including accommodation and transfers.",
+          text: 'Yes. A dedicated bilingual coordinator supports you throughout your trip, and professional medical interpreting can be arranged for any appointments where it\'s needed.',
         },
       },
       {
@@ -67,31 +59,15 @@ const SCHEMA = [
         name: 'How is pricing confirmed?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'You get a clear service plan and an estimate of the costs in writing before travel. The final treatment cost will be at the discretion of the hospital and will be confirmed by the hospital.',
+          text: 'You receive a clear service plan and estimated costs in writing before you travel. For health services, the hospital confirms the final treatment cost.',
         },
       },
       {
         '@type': 'Question',
-        name: 'Are travel and hotel costs included?',
+        name: 'Does M provide medical treatment?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'Travel, accommodation, and local transport are all arranged via reputable partners and are shown in your estimated costs. You pay the hospital, treatment, and travel costs directly to the providers as part of your own out-of-pocket costs, separately from our service fees.',
-        },
-      },
-      {
-        '@type': 'Question',
-        name: 'What happens after I return home?',
-        acceptedAnswer: {
-          '@type': 'Answer',
-          text: "We'll help you to collect your reports and keep you in touch with your provider so that your healthcare in China continues seamlessly once you're back home.",
-        },
-      },
-      {
-        '@type': 'Question',
-        name: 'How do I share my medical records safely?',
-        acceptedAnswer: {
-          '@type': 'Answer',
-          text: "Please don't send your records via our enquiry form. Once we've agreed a service, we'll let you know precisely how you can send your records securely.",
+          text: 'No. M coordinates medical care in China for foreigners, including records, appointments, translation and travel. Licensed healthcare professionals and medical institutions make all medical decisions and provide all treatment.',
         },
       },
       {
@@ -99,7 +75,7 @@ const SCHEMA = [
         name: 'Do my medical records need translating?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'Not in all cases. We look at your records first to establish what needs translating and then provide a separate quote for our medical record translation services so you can make your decision prior to any translation taking place.',
+          text: 'Not always. We review your records first to see what needs translating, then send a separate quote for our medical record translation services, so you can decide before any translation begins.',
         },
       },
     ],
@@ -124,130 +100,141 @@ export default function FaqPage() {
             Questions, <em>answered.</em>
           </h1>
           <p className="lead">
-            Everything you need to know about M's Business, Lifestyle and Health services in China. Can't
-            find your answer? Ask us in a free consultation.
+            Everything you need to know about planning business, lifestyle and health trips to China
+            with M. Can't find your answer? Ask us in a free consultation.
           </p>
         </div>
       </section>
 
       <section className="section" style={{ paddingTop: '40px' }}>
         <div className="container" style={{ maxWidth: '900px' }}>
+
           <div className="faq-group" style={{ marginTop: '0' }}>
-            <h2>About M</h2>
+            <h2>General</h2>
             <Faq
               items={[
                 [
                   'What does M do?',
-                  'M Global Health, Inc. is your private concierge in China — covering Business, Lifestyle and Health. We arrange executive business visits and industry connections, premium lifestyle and travel experiences, and healthcare coordination with licensed providers in China, all with a dedicated bilingual team.',
+                  'M Global Health is your private concierge in China, covering Business, Lifestyle and Health. We arrange curated business visits, private travel, hotels and transport, and coordinate health services, with a dedicated bilingual coordinator from arrival to departure.',
+                ],
+                [
+                  'Can I combine business, lifestyle and health in one trip?',
+                  "Yes, you can book one pillar in isolation or combine them, e.g. business visits with a few days of city exploration and an executive health check. We'll put together one plan around your dates.",
                 ],
                 [
                   'What is the free consultation?',
-                  "It's a conversation about your goals, dates and priorities — whether that's a business visit, a lifestyle trip, healthcare, or a combination. It isn't a medical consultation or a sales call. It helps us understand what you need and recommend the right next step.",
+                  "It's a planning call about your goals, dates and options. It isn't a medical consultation or diagnosis. It helps us understand what you need and recommend the right next step.",
                 ],
                 [
                   'Which countries do you serve?',
-                  "We support visitors and patients from around the world. Whether you are coming to China for business, a lifestyle experience or medical care, we can arrange your trip end to end.",
-                ],
-                [
-                  'Does M provide medical treatment?',
-                  'No. For health services, M is a coordination and concierge service. Licensed healthcare professionals and medical institutions make all medical decisions and provide all treatment.',
+                  "We cater to international visitors from all over the world, whether you're in China for business, for leisure or for care. We'll also provide you with a written second opinion from back home if required.",
                 ],
               ]}
             />
           </div>
+
           <div className="faq-group">
-            <h2>Business services</h2>
+            <h2>Business</h2>
             <Faq
               items={[
                 [
                   'What business services does M arrange?',
-                  'We curate executive visits, factory tours, industry introductions and business connections across China. Everything is arranged to your brief — meetings, itinerary, transport and accommodation — so you can focus on the relationship, not the logistics.',
+                  'We arrange curated business visits, industry connections and executive experiences in China, all planned around your objectives. Your bilingual co-ordinator will deal with the scheduling, transport and communication so that you can focus your time on the actual meetings.',
                 ],
                 [
-                  'Can M arrange meetings and introductions in China?',
-                  'Yes. We work with our local network to arrange relevant industry introductions, business visits and executive experiences tailored to your sector and objectives.',
-                ],
-                [
-                  'Do you work with individual executives or companies?',
-                  'Both. We work with individual business travellers and with companies sending teams to China. The itinerary, group size and priorities are always tailored to the brief.',
+                  'Can you support me in business meetings?',
+                  'Yes. Your dedicated bilingual coordinator can support you in meetings and on the move, and private transport is arranged between every visit.',
                 ],
               ]}
             />
           </div>
+
           <div className="faq-group">
-            <h2>Lifestyle services</h2>
+            <h2>Lifestyle</h2>
             <Faq
               items={[
                 [
-                  'What lifestyle experiences does M arrange?',
-                  'Private travel, premium hotels, fine dining reservations, cultural experiences, local guides and bespoke transportation — we arrange China at its very best, tailored to your interests and schedule.',
+                  'What does your concierge service include?',
+                  'Depending on your plan, it can include private airport pickup, five-star hotels, private local transport, local experiences and a dedicated bilingual coordinator. All of it is arranged via trusted partners so your days run very smoothly.',
                 ],
                 [
-                  'Can M arrange private dining or cultural experiences?',
-                  'Yes. We can arrange private dining, guided cultural and historical visits, local market tours, day trips and exclusive experiences depending on your destination and interests.',
+                  'Can you arrange travel and local experiences between meetings or appointments?',
+                  'Yes. Private travel and local experiences are part of our Lifestyle pillar, so we can plan your free time around your meetings and appointments.',
                 ],
               ]}
             />
           </div>
+
           <div className="faq-group">
             <h2>Planning your trip</h2>
             <Faq
               items={[
                 [
                   'Do I need a visa to visit China?',
-                  'Entry rules will vary according to your nationality and the purpose of your visit, and they are subject to change. Always check the most up-to-date requirements with the Chinese Embassy in your country before traveling to China.',
+                  'Entry rules differ by nationality and by the purpose of your visit, and they are subject to change. Always check the latest requirements with the Chinese Embassy in your country prior to travelling.',
                 ],
                 [
                   'Will someone speak English with me?',
-                  'Yes, we have a dedicated bilingual coordinator to support you throughout your trip, and we will have professional medical interpreting arranged for you for any appointments where that is required.',
+                  "Yes. A dedicated bilingual coordinator supports you throughout your trip, and professional medical interpreting can be arranged for any appointments where it's needed.",
                 ],
                 [
-                  'Can a family member travel with me?',
+                  'Can a family member or colleague travel with me?',
                   "Yes. Our concierge can look after your companion's stay as well as yours, including accommodation and transfers.",
                 ],
               ]}
             />
           </div>
+
           <div className="faq-group">
             <h2>Quotes and pricing</h2>
             <Faq
               items={[
                 [
                   'How is pricing confirmed?',
-                  'You get a clear service plan and an estimate of the costs in writing before travel. The final treatment cost will be at the discretion of the hospital and will be confirmed by the hospital.',
+                  'You receive a clear service plan and estimated costs in writing before you travel. For health services, the hospital confirms the final treatment cost.',
                 ],
                 [
                   'Are travel and hotel costs included?',
-                  'Travel, accommodation, and local transport are all arranged via reputable partners and are shown in your estimated costs. You pay the hospital, treatment, and travel costs directly to the providers as part of your own out-of-pocket costs, separately from our service fees.',
+                  'Travel, accommodation and local transport are arranged through trusted partners and shown in your estimated costs. Hospital, treatment and travel costs are paid directly to the providers, separately from our service fees.',
                 ],
               ]}
             />
           </div>
+
           <div className="faq-group">
-            <h2>Aftercare and records</h2>
+            <h2>Health, aftercare and records</h2>
             <Faq
               items={[
                 [
+                  'Does M provide medical treatment?',
+                  'No. M coordinates medical care in China for foreigners, including records, appointments, translation and travel. Licensed healthcare professionals and medical institutions make all medical decisions and provide all treatment.',
+                ],
+                [
+                  'Can I get a second opinion without travelling?',
+                  "Yes. Our online medical second opinion is a written, records-based review by a specialist in China. There's no travel and no video visit, and you can share the written opinion with your own doctor.",
+                ],
+                [
                   'What happens after I return home?',
-                  "We'll help you to collect your reports and keep you in touch with your provider so that your healthcare in China continues seamlessly once you're back home.",
+                  "We help you collect your reports and stay in touch with your provider, so your care continues smoothly once you're home.",
                 ],
                 [
                   'How do I share my medical records safely?',
-                  "Please don't send your records via our enquiry form. Once we've agreed a service, we'll let you know precisely how you can send your records securely.",
+                  "Please don't send records through our enquiry form. Once we've agreed a service, we'll tell you exactly how to send them securely.",
                 ],
                 [
                   'Do my medical records need translating?',
-                  'Not in all cases. We look at your records first to establish what needs translating and then provide a separate quote for our medical record translation services so you can make your decision prior to any translation taking place.',
+                  'Not always. We review your records first to see what needs translating, then send a separate quote for our medical record translation services, so you can decide before any translation begins.',
                 ],
               ]}
             />
           </div>
+
         </div>
       </section>
 
       <Cta
         title="Still have a question?"
-        text="Ask our concierge team about Business, Lifestyle or Health in China. We reply within one business day."
+        text="Ask the M team about business, lifestyle or health in China. We reply within one business day."
       />
     </>
   )

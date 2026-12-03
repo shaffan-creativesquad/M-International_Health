@@ -5,28 +5,28 @@ import { Icon } from '../components/Icons'
 
 const faqItems = [
   [
-    'What does medical assistance in China for foreigners include?',
-    "It will depend on your individual case. Coordination can cover hospital and department direction, appointment coordination, record preparation, pre-travel arrangements, on-site support, test visits, and next steps. We'll confirm the scope in writing.",
+    'What counts as a complex case?',
+    'Cases involving more than one speciality or department, cases that need coordination between several hospitals, cases with a long treatment history, or cases with complex admission and surgical pathways.',
   ],
   [
-    'Is this a fixed package?',
-    'No. We look at your individual case requirements and put together a written plan and quote prior to any work commencing.',
+    'How is complex medical case coordination different from standard coordination?',
+    "The difference lies in the complexity of the case and how it's coordinated, not the length of your stay. Your plan is tailored to every part of your care.",
   ],
   [
-    'How do you go about choosing the right hospital or the right department?',
-    "We start with your records and the question you're trying to answer, then work out which specialty and which hospital type would be the one to deal with that case.",
+    'How is pricing decided?',
+    'Fees are based on the service your case actually needs. You get a full written plan and quote tailored to your case and scope of work, which you approve before any work begins.',
   ],
   [
-    'Will someone be standing by me in China?',
-    'Yes. On-site communication and process support can be included in your plan. Professional medical interpreting is quoted separately if required.',
+    'Are translation and interpreting included?',
+    'Professional translation and interpreting are quoted as part of your plan where required.',
   ],
   [
-    'Are hospital and medical costs included?',
-    'No. You pay the registration, consultations, tests, treatment, flights, and accommodation directly to the providers. Our service fees are separate.',
+    'Are medical costs included in the plan?',
+    'No. Hospital, specialist, treatment and any other medical costs are paid directly to the providers. Our service fees are separate.',
   ],
   [
-    'Can you guarantee that a hospital will accept my case?',
-    "No. That depends on the hospital and the specialist. We'll prepare your request appropriately, communicate with them professionally, and then follow through.",
+    'Can you guarantee hospital acceptance?',
+    'No. The hospital and the relevant specialist decide whether and when they accept a case. We prepare your request properly and make sure it reaches them.',
   ],
 ]
 
@@ -34,31 +34,31 @@ export default function ComplexCaseCoordination() {
   return (
     <>
       <Seo
-        title="Complex Case Coordination in China | M Global Health, Inc."
-        description="Planning to travel to China for treatment? M Global Health, Inc. coordinates hospital direction, appointments, record preparation, and on-site support. Written plan before any work begins."
+        title="Complex Medical Case Coordination in China | M Global Health, Inc."
+        description="Complex medical case coordination built around your case. M Global Health creates a bespoke written plan across multiple specialities, departments and hospitals. Nothing starts until you've approved it."
         path="/complex-case-coordination"
       />
 
       <section className="page-hero lattice">
         <div className="container split wide-left">
           <div>
-            <Crumbs items={[['Treatment', null], ['Complex Case Coordination', null]]} />
-            <span className="eyebrow">Cross-border medical coordination | For patients travelling to China</span>
+            <Crumbs items={[['Health', null], ['Complex Case Coordination', null]]} />
+            <span className="eyebrow">Health | Complex Case Coordination | Tailored written plan</span>
             <h1>
-              Medical assistance in China for foreigners,{' '}
-              <em>from the first step to the last.</em>
+              Complex medical case coordination,{' '}
+              <em>built around your case.</em>
             </h1>
             <p className="lead">
-              If you're planning to go to China for treatment, we'll advise you on exactly which services your
-              case requires — hospital and department direction, appointment coordination, record preparation,
-              and on-site support. You'll get a written plan and a quote prior to any work commencing.
+              Some cases involve several specialities, several hospitals or a long treatment history.
+              We look at the full picture and create a bespoke written plan and quote based on your
+              case and the level of coordination it needs. Nothing starts until you've approved it.
             </p>
             <div className="trust-row">
               <span>
-                <span className="dot"></span>Written plan before work begins
+                <span className="dot"></span>Tailored written plan and quote
               </span>
               <span>
-                <span className="dot"></span>On-site communication support
+                <span className="dot"></span>Multi-speciality, multi-hospital support
               </span>
               <span>
                 <span className="dot"></span>Reply within 2 business days
@@ -67,7 +67,7 @@ export default function ComplexCaseCoordination() {
           </div>
           <EnquiryForm
             name="lp-complex-case"
-            title="Plan your care in China"
+            title="Tell us about your case"
             dark
             interest="complex-case"
             compact
@@ -80,7 +80,7 @@ export default function ComplexCaseCoordination() {
           <div className="section-head">
             <span className="eyebrow">How it works</span>
             <h2>
-              International medical coordination, <em>in four steps.</em>
+              Comprehensive medical coordination, <em>in four steps.</em>
             </h2>
           </div>
           <div className="grid-4 steps">
@@ -91,18 +91,18 @@ export default function ComplexCaseCoordination() {
             </div>
             <div>
               <div className="step-num">02</div>
-              <h3>We assess your case</h3>
-              <p>We reply within 2 business days and assess which services your case needs.</p>
+              <h3>We review your case</h3>
+              <p>We reply within 2 business days and review your case.</p>
             </div>
             <div>
               <div className="step-num">03</div>
-              <h3>You receive a written plan</h3>
-              <p>A written plan and quote, confirmed before any work begins.</p>
+              <h3>You receive a tailored written plan</h3>
+              <p>A written plan and quote, which you approve before work begins.</p>
             </div>
             <div>
               <div className="step-num">04</div>
               <h3>Full coordination begins</h3>
-              <p>We coordinate your appointments, pre-travel preparation, and on-site support in China.</p>
+              <p>We coordinate across specialities, departments and hospitals as your plan sets out.</p>
             </div>
           </div>
           <p className="form-note" style={{ textAlign: 'center', marginTop: '20px' }}>
@@ -116,43 +116,43 @@ export default function ComplexCaseCoordination() {
           <div className="section-head">
             <span className="eyebrow">What it includes</span>
             <h2>
-              Every stage of your care, <em>carefully coordinated.</em>
+              Support for cases <em>with many moving parts.</em>
             </h2>
           </div>
           <div className="grid-3">
             <div className="card">
               <Icon />
-              <h3>Hospital Direction</h3>
-              <p>We identify the right hospital type and department for your case through our hospital coordination services.</p>
+              <h3>Multiple Specialities</h3>
+              <p>Coordination when your care involves more than one speciality or department.</p>
             </div>
             <div className="card">
               <Icon />
-              <h3>Appointment Coordination</h3>
-              <p>We prepare and follow through on hospital appointments on your behalf.</p>
+              <h3>Several Hospitals</h3>
+              <p>One structured plan across every hospital involved.</p>
             </div>
             <div className="card">
               <Icon />
-              <h3>Record Preparation</h3>
-              <p>We organize your records so the hospital's international patient office can review them.</p>
+              <h3>Treatment History</h3>
+              <p>Extensive prior records organised so each provider sees the full picture.</p>
             </div>
             <div className="card">
               <Icon variant="red" />
-              <h3>Pre-Travel Arrangements</h3>
-              <p>We complete preparations before you book anything.</p>
+              <h3>Complex Pathways</h3>
+              <p>Support through complex admission and surgical pathways.</p>
             </div>
             <div className="card">
               <Icon variant="red" />
-              <h3>On-Site Support</h3>
-              <p>Communication and process support during your visit in China.</p>
+              <h3>Tailored Plan</h3>
+              <p>A written plan and quote based on your case and service scope.</p>
             </div>
             <div className="card">
               <Icon variant="red" />
-              <h3>Test Visits and Next Steps</h3>
-              <p>Coordinate medical appointments for test visits and arrange follow-up.</p>
+              <h3>Translation and Interpreting</h3>
+              <p>Quoted separately as part of your plan, where needed.</p>
             </div>
           </div>
           <p className="form-note" style={{ marginTop: '20px' }}>
-            Professional translation and interpreting are assessed and quoted separately when required.
+            Pricing reflects your case's complexity and the coordination it requires, not the number of days you stay.
           </p>
         </div>
       </section>
@@ -162,20 +162,22 @@ export default function ComplexCaseCoordination() {
           <div>
             <span className="eyebrow">Why choose M</span>
             <h2>
-              Care in China, <em>without the complexity.</em>
+              Complexity, <em>carefully coordinated.</em>
             </h2>
             <p className="lead">
-              Different languages, unfamiliar hospital systems, and the sheer complexity of the procedures can
-              all have a bearing on the speed of care. Our International Patient Services in China take that
-              very complex situation and turn it into a clear written plan so that medical services in China for
-              foreigners are a very structured and manageable process.
+              If your care involves a number of specialities or a number of different hospitals, then
+              the details can easily get lost. Our Medical Case Coordination service takes all the
+              pieces of your case and puts them into one well-structured written plan which provides
+              you with the very highest level of medical support. As part of M's Health's offering,
+              our concierge team can also arrange your accommodation and private transport around
+              your care.
             </p>
           </div>
           <ul className="check-list">
-            <li>Services tailored to what your case actually needs</li>
-            <li>Requests prepared properly for international patient offices</li>
-            <li>Waiting time between appointments is not billed as daily support</li>
-            <li>Scope and fees confirmed in writing before work begins</li>
+            <li>Every speciality and hospital working from one plan</li>
+            <li>Extensive treatment history organised and indexed</li>
+            <li>Support tailored to complexity, not length of stay</li>
+            <li>Scope and fees approved in writing before work begins</li>
           </ul>
         </div>
       </section>
@@ -183,10 +185,9 @@ export default function ComplexCaseCoordination() {
       <section className="section tight">
         <div className="container">
           <div className="notice gold">
-            M Global Health, Inc. runs the process. We are not a medical provider in any way and do not
-            diagnose or make any treatment recommendations. The hospitals and the specialists themselves decide
-            whether they will take the case. Medical, travel, and third-party costs are all separate and are
-            paid directly to the providers.
+            M Global Health provides medical support coordination. We are not a medical provider and
+            do not diagnose or give treatment advice. Hospitals and specialists decide whether they
+            accept a case. You pay medical and third-party costs directly to the providers.
           </div>
         </div>
       </section>
@@ -202,8 +203,8 @@ export default function ComplexCaseCoordination() {
       </section>
 
       <Cta
-        title="Start your medical assistance in China for foreigners."
-        text="Request your written care plan today. We reply within 2 business days."
+        title="Start your complex medical case coordination."
+        text="Request your tailored written plan today. We reply within 2 business days."
       />
     </>
   )

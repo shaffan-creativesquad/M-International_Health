@@ -277,7 +277,7 @@ export default function Home() {
                 A written second opinion from a specialist in China on your existing diagnosis or
                 treatment plan. It's based on your records, with no travel and no video visit.
               </p>
-              <Link className="link-arrow" to="/travel-health-checkup">
+              <Link className="link-arrow" to="/medical-second-opinion">
                 Learn more
               </Link>
             </div>

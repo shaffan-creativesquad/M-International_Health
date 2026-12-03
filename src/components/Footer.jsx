@@ -25,7 +25,7 @@ export default function Footer() {
             <h4 style={{ marginTop: '24px' }}>Medical Services</h4>
             <ul>
               <li>
-                <Link to="/travel-health-checkup">Medical Second Opinion</Link>
+                <Link to="/medical-second-opinion">Medical Second Opinion</Link>
               </li>
               <li>
                 <Link to="/medical-translation">Medical Translation</Link>

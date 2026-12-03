@@ -8,8 +8,8 @@ export default function FreeConsultation() {
   return (
     <>
       <Seo
-        title="Free Care Coordination Consultation | M Global Health, Inc."
-        description="Book a free care coordination consultation with M Global Health, Inc.. Share your goals and dates, and we reply within one business day with next steps."
+        title="Free Consultation | M Global Health, Inc."
+        description="Book a free consultation with M Global Health, Inc. Business, lifestyle or health: share a few details and we reply within one business day with clear next steps."
         path="/free-consultation"
       />
 
@@ -19,16 +19,17 @@ export default function FreeConsultation() {
             <Crumbs items={[['Free Consultation', null]]} />
             <span className="eyebrow">Free consultation</span>
             <h1 style={{ fontSize: 'clamp(2.2rem,4.2vw,3.5rem)', margin: '6px 0 20px' }}>
-              Begin your <em>China experience.</em>
+              Let's plan your <em>time in China.</em>
             </h1>
             <p className="lead">
-              Share a few details about your goals — business, lifestyle or health — and our concierge
-              team will reply within one business day with clear next steps.
+              Business, lifestyle or health: share a few details and the M team will reply within one
+              business day with clear next steps. For health trips, this is the first step in our
+              international patient support services.
             </p>
             <div className="notice" style={{ marginTop: '28px' }}>
-              <b>Please note:</b> this is a care coordination consultation about your goals, your dates, and
-              your options. It is not a medical consultation or a diagnosis. Any medical advice would always
-              come from your chosen licensed provider.
+              <b>Please note:</b> this is a planning consultation about your goals, dates and options.
+              It is not a medical consultation or diagnosis. Any medical advice always comes from your
+              chosen licensed provider.
             </div>
             <div className="contact-cards">
               <div className="contact-card">
@@ -48,7 +49,7 @@ export default function FreeConsultation() {
               {/* TODO: add email and WhatsApp contact cards once M confirms them */}
             </div>
           </div>
-          <EnquiryForm name="consultation" title="Request your care plan" />
+          <EnquiryForm name="consultation" title="Request your plan" />
         </div>
       </section>
     </>

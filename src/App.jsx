@@ -23,7 +23,7 @@ export default function App() {
     <Routes>
       <Route element={<Layout />}>
         <Route path="/" element={<Home />} />
-        <Route path="/travel-health-checkup" element={<TravelHealthCheckup />} />
+        <Route path="/medical-second-opinion" element={<TravelHealthCheckup />} />
         <Route path="/medical-translation" element={<MedicalTranslation />} />
         <Route path="/cross-border-coordination" element={<CrossBorderCoordination />} />
         <Route path="/complex-case-coordination" element={<ComplexCaseCoordination />} />

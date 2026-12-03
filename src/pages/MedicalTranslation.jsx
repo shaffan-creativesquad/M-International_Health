@@ -5,28 +5,28 @@ import { Icon } from '../components/Icons'
 
 const faqItems = [
   [
-    'Is this an online specialist medical consultation?',
-    "It's a written, records-based opinion. You request a specialist second opinion online, and you get the specialist's written response (no video or phone call).",
+    'Do all my records need translating?',
+    "Not necessarily. We look at your records first to establish precisely what needs to be translated, so you're only being charged for what your case actually requires.",
   ],
   [
-    "Can I get a second opinion on treatment plan options I've already been offered?",
-    "Yes. Let us know what you've been offered and what your decision is about. A specialist will then go through your treatment plan questions against your records.",
+    'What types of documents can you translate?',
+    'We coordinate translation of discharge and consultation summaries, pathology reports, imaging reports, lab results and medication lists, the range of reports a specialist would normally need.',
   ],
   [
-    'Can I get a second opinion for medical diagnosis?',
-    'Yes. If you already have a diagnosis, then a specialist in China will look at your records and give you a written opinion.',
+    'Can you translate my lab and test results?',
+    'Yes. Medical test report translation covers lab panels, pathology reports and imaging reports with the values and terminology being accurate.',
   ],
   [
-    'Is this a medical consultation with Chinese doctors?',
-    'This is a written review by a qualified specialist in China based on your records. An online medical specialist opinion is essentially your own records being reviewed by an expert, with you not having to travel or attend a face-to-face appointment.',
+    'Do you provide medical interpreting?',
+    'Yes. If your care pathway requires it, we arrange professional medical interpreting. We confirm the scope and cost with you before booking anything.',
   ],
   [
-    'How is M different from other medical second opinion services?',
-    'We deal with the bits that normally hold up a cross-border case (the record organisation, the translation assessment and getting your case to the right specialist). You get an expert medical opinion online without having to do any of that yourself.',
+    'How much does translation cost?',
+    'It depends on the volume and type of documents. We assess your records and send a separate translation quote, so you can decide before any translation starts.',
   ],
   [
-    'Is this the same as an online doctor second opinion?',
-    "It's the same, just written up based on your records and carried out by a qualified professional who will look at your existing records. We'll work around those.",
+    'Can translation be combined with a second opinion?',
+    "Yes. Our medical records coordination service prepares your translated records, so they're ready for a written second opinion from a specialist in China.",
   ],
 ]
 
@@ -34,31 +34,31 @@ export default function MedicalTranslation() {
   return (
     <>
       <Seo
-        title="Medical Translation | M Global Health, Inc."
-        description="Get a written medical second opinion from a specialist in China. Records-based, no travel required. M Global Health, Inc. organises your records and coordinates the opinion."
+        title="Professional Medical Record Translation Services | M Global Health, Inc."
+        description="Professional medical record translation services, coordinated for you. M Global Health assesses what needs translating, confirms scope and cost up front, and arranges professional translation and interpreting."
         path="/medical-translation"
       />
 
       <section className="page-hero lattice">
         <div className="container split wide-left">
           <div>
-            <Crumbs items={[['Medical Translation', null]]} />
-            <span className="eyebrow">Medical second opinion | No travel required</span>
+            <Crumbs items={[['Health', null], ['Medical Translation', null]]} />
+            <span className="eyebrow">Health | Medical Translation | Records ready for review</span>
             <h1>
-              Your online medical second opinion,{' '}
-              <em>from a specialist in China.</em>
+              Professional medical record translation services,{' '}
+              <em>coordinated for you.</em>
             </h1>
             <p className="lead">
-              You already have a diagnosis or treatment plan. We organise your records, assess what needs
-              translating, and coordinate a written medical second opinion from a specialist in China.
-              Everything is based on your records so that you can stay at home.
+              Specialists can only look at what they can read. We review your existing records, assess
+              what needs translating, and arrange professional translation and medical interpreting where
+              required. We confirm the scope and cost prior to any work commencing.
             </p>
             <div className="trust-row">
               <span>
-                <span className="dot"></span>Records-based written opinion
+                <span className="dot"></span>Translation needs assessed first
               </span>
               <span>
-                <span className="dot"></span>No travel, no video visit
+                <span className="dot"></span>Scope and cost confirmed up front
               </span>
               <span>
                 <span className="dot"></span>Reply within 2 business days
@@ -67,7 +67,7 @@ export default function MedicalTranslation() {
           </div>
           <EnquiryForm
             name="lp-medical-translation"
-            title="Request your second opinion"
+            title="Request a translation assessment"
             dark
             interest="translation-interpreting"
             compact
@@ -80,7 +80,7 @@ export default function MedicalTranslation() {
           <div className="section-head">
             <span className="eyebrow">How it works</span>
             <h2>
-              An independent medical opinion, <em>in four steps.</em>
+              Medical record translation services, <em>in four steps.</em>
             </h2>
           </div>
           <div className="grid-4 steps">
@@ -92,21 +92,21 @@ export default function MedicalTranslation() {
             <div>
               <div className="step-num">02</div>
               <h3>We reply within 2 business days</h3>
-              <p>With what's missing and the next step.</p>
+              <p>With what we need and the next step.</p>
             </div>
             <div>
               <div className="step-num">03</div>
-              <h3>We organise your records</h3>
-              <p>And confirm any translation in writing first.</p>
+              <h3>We review your records</h3>
+              <p>And confirm the translation scope and cost in writing.</p>
             </div>
             <div>
               <div className="step-num">04</div>
-              <h3>Written opinion delivered</h3>
-              <p>We coordinate your second opinion with doctors in China and provide a written response.</p>
+              <h3>Records delivered ready for review</h3>
+              <p>Once you approve, we arrange professional translation and deliver your records ready for review.</p>
             </div>
           </div>
           <p className="form-note" style={{ textAlign: 'center', marginTop: '20px' }}>
-            Timing depends on your records and the specialty involved.
+            Timing depends on the volume and type of records involved.
           </p>
         </div>
       </section>
@@ -116,43 +116,43 @@ export default function MedicalTranslation() {
           <div className="section-head">
             <span className="eyebrow">What it includes</span>
             <h2>
-              A fully coordinated specialist <em>medical second opinion.</em>
+              Every report, scan and result, <em>made readable.</em>
             </h2>
           </div>
           <div className="grid-3">
             <div className="card">
               <Icon />
-              <h3>Case Assessment</h3>
-              <p>We review your request and tell you what's missing.</p>
-            </div>
-            <div className="card">
-              <Icon />
               <h3>Records Organised</h3>
-              <p>We sort and index your files for a specialist review.</p>
+              <p>We sort and index your files as part of our medical records coordination services.</p>
             </div>
             <div className="card">
               <Icon />
               <h3>Translation Assessment</h3>
-              <p>We confirm what needs translating and provide a quote before any work starts.</p>
+              <p>We confirm which documents need translating before anything starts.</p>
+            </div>
+            <div className="card">
+              <Icon />
+              <h3>Report Translation</h3>
+              <p>Professional medical report translation services for discharge and consultation summaries.</p>
             </div>
             <div className="card">
               <Icon variant="red" />
-              <h3>Specialty Direction</h3>
-              <p>We send your case to the right specialty for review by a medical specialist in China.</p>
+              <h3>Test Results</h3>
+              <p>Medical test report translation for lab, pathology and imaging reports.</p>
             </div>
             <div className="card">
               <Icon variant="red" />
-              <h3>Written Opinion</h3>
-              <p>Delivered in writing so that you can share it with your own doctor.</p>
+              <h3>Medical Interpreting</h3>
+              <p>Professional interpreting arranged when your care pathway requires it.</p>
             </div>
             <div className="card">
               <Icon variant="red" />
-              <h3>End-to-End Coordination</h3>
-              <p>We manage every step through to delivery.</p>
+              <h3>Clear Quote</h3>
+              <p>Scope and cost explained up front, arranged only after you confirm.</p>
             </div>
           </div>
           <p className="form-note" style={{ marginTop: '20px' }}>
-            Professional medical translation is quoted separately, if your records need it.
+            Translation and interpreting are quoted separately from our service fees.
           </p>
         </div>
       </section>
@@ -162,18 +162,20 @@ export default function MedicalTranslation() {
           <div>
             <span className="eyebrow">Why choose M</span>
             <h2>
-              Reassurance from <em>a specialist in China.</em>
+              Medical detail, <em>preserved in every language.</em>
             </h2>
             <p className="lead">
-              An international medical second opinion gives you the view of an international medical specialist
-              working in a different healthcare system. A China medical second opinion brings that perspective
-              to you in writing rather than requiring you to travel there to see the specialist.
+              Clinical terminology, test results and imaging findings all need to be worded precisely.
+              Our medical document translation service ensures that the specialist in China gets your
+              records fully translated and indexed appropriately so that their case can be properly
+              assessed. It's one element of M's Health, and the same team can arrange your wider trip
+              to China if required.
             </p>
           </div>
           <ul className="check-list">
-            <li>A medical expert second opinion based on your existing records</li>
-            <li>Records organised so the specialist can read them properly</li>
-            <li>Confirm translation needs before anything is translated</li>
+            <li>Only the documents that need it are translated</li>
+            <li>Records indexed so specialists can find what matters</li>
+            <li>Interpreting arranged around your care pathway</li>
             <li>Scope and fees confirmed in writing before work begins</li>
           </ul>
         </div>
@@ -182,10 +184,9 @@ export default function MedicalTranslation() {
       <section className="section tight">
         <div className="container">
           <div className="notice gold">
-            M Global Health, Inc. manages the process. We are not a medical provider, and we do not diagnose
-            or make any treatment recommendations. A qualified medical professional will provide the written
-            opinion. A second opinion is not a substitute for the care you would normally receive from your own
-            doctor.
+            M Global Health arranges translation and interpreting. We are not a medical provider and
+            do not diagnose or make treatment recommendations. Translation is quoted separately after
+            assessment. All medical decisions are made by licensed healthcare professionals.
           </div>
         </div>
       </section>
@@ -201,8 +202,8 @@ export default function MedicalTranslation() {
       </section>
 
       <Cta
-        title="Get a second view on your care."
-        text="Request your online medical second opinion today. We reply within 2 business days."
+        title="Get your records ready for review."
+        text="Request medical record translation services today. We reply within 2 business days."
       />
     </>
   )

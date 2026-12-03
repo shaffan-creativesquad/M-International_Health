@@ -21,7 +21,7 @@ export default function ShenzhenHealthJourney() {
           </h1>
           <p className="lead">
             Five days in one of China's most forward-thinking cities, with a premium health checkup, a
-            traditional Chinese wellness experience, and every detail arranged for you.
+            traditional Chinese wellness experience and every detail arranged for you.
           </p>
           <div className="btn-row">
             <Link className="btn" to="/free-consultation">
@@ -47,7 +47,7 @@ export default function ShenzhenHealthJourney() {
             </div>
             <div className="card" style={{ textAlign: 'center' }}>
               <h3 style={{ marginTop: 0, marginBottom: '8px', color: 'var(--jade)' }}>$2,999 / person</h3>
-              <p style={{ margin: 0 }}>Five-star stay, transfers, and guide included.</p>
+              <p style={{ margin: 0 }}>Five-star stay, transfers and guide included.</p>
             </div>
             <div className="card" style={{ textAlign: 'center' }}>
               <h3 style={{ marginTop: 0, marginBottom: '8px' }}>Shenzhen, China</h3>
@@ -60,7 +60,7 @@ export default function ShenzhenHealthJourney() {
       <section className="section bg-sand">
         <div className="container">
           <div className="section-head">
-            <span className="eyebrow">What's Included</span>
+            <span className="eyebrow">What's included</span>
             <h2>
               Everything arranged, <em>so you can focus on the experience.</em>
             </h2>
@@ -70,7 +70,7 @@ export default function ShenzhenHealthJourney() {
               <Icon />
               <h3>Five-Star Accommodation</h3>
               <p>
-                Four nights in a premium hotel in the heart of Shenzhen, selected for comfort, location,
+                Four nights in a premium hotel in the heart of Shenzhen, chosen for comfort, location
                 and easy access to your health appointments.
               </p>
             </div>
@@ -78,7 +78,7 @@ export default function ShenzhenHealthJourney() {
               <Icon />
               <h3>Private Airport Pickup</h3>
               <p>
-                Met on arrival and driven straight to your hotel. No taxis, no waiting.
+                Met on arrival and driven straight to your hotel, with no taxis and no waiting.
               </p>
             </div>
             <div className="card">
@@ -93,47 +93,45 @@ export default function ShenzhenHealthJourney() {
               <Icon />
               <h3>English-Speaking Guide</h3>
               <p>
-                A dedicated English-speaking guide for your city experiences, your dining and all
-                the local highlights.
+                A dedicated English-speaking guide for your city experiences, dining and local highlights.
               </p>
             </div>
             <div className="card">
               <Icon />
               <h3>Dedicated Bilingual Coordination</h3>
               <p>
-                Your coordination team works in both English and Chinese, manages your schedule and
-                appointments, and is on hand throughout your stay.
+                Your coordination team works in English and Chinese, manages your schedule and
+                appointments, and stays on hand throughout your stay.
               </p>
             </div>
             <div className="card">
               <Icon variant="red" />
               <h3>Shenzhen Travel Experiences</h3>
               <p>
-                Curated cultural and city experiences that will show you the real Shenzhen — a very
-                modern, very vibrant city, far beyond the clinic.
+                Curated cultural and city experiences that show you the real Shenzhen, a modern,
+                vibrant city well beyond the clinic.
               </p>
             </div>
             <div className="card">
               <Icon variant="gold" />
-              <h3>Complimentary Premium Health Checkup</h3>
+              <h3>Complimentary Premium Executive Health Checkup</h3>
               <p>
-                Full premium health checkup in Shenzhen included.
+                A full premium executive health checkup in Shenzhen, included in your journey.
               </p>
             </div>
             <div className="card">
               <Icon variant="gold" />
               <h3>Complimentary Traditional Chinese Wellness</h3>
               <p>
-                An authentic Traditional Chinese wellness session and one of the highlights of the
-                trip, which you will definitely take away with you.
+                An authentic traditional Chinese wellness session, and one of the highlights of the trip.
               </p>
             </div>
             <div className="card">
               <Icon />
               <h3>Reports and Follow-Up</h3>
               <p>
-                We'll help you collect your checkup reports and keep you in touch with your provider
-                once you're home.
+                We help you collect your checkup reports and stay in touch with your provider once
+                you're home.
               </p>
             </div>
           </div>
@@ -153,10 +151,9 @@ export default function ShenzhenHealthJourney() {
               A city built for <em>modern living.</em>
             </h2>
             <p>
-              Shenzhen is one of China's most progressive cities, with some pretty striking
-              architecture, five-star hotels, and a very much alive urban culture which many
-              international visitors never get to see. That's why we picked Shenzhen as our first
-              Health Journey city.
+              Shenzhen is one of China's most progressive cities, with striking architecture, five-star
+              hotels and a vibrant urban culture that many international visitors never get to see.
+              That's why we chose it as our first Health Journey city.
             </p>
             <ul className="check-list" style={{ marginTop: '24px' }}>
               <li>Modern healthcare and wellness options</li>
@@ -177,7 +174,7 @@ export default function ShenzhenHealthJourney() {
             </h2>
             <p>
               This isn't a medical trip with a hotel attached. It's a fully designed China experience
-              with healthcare included. Your guide takes you to great food, local culture, and the
+              with healthcare included. Your guide takes you to great food, local culture and the
               highlights of Shenzhen, all planned around your appointments at a pace that suits you.
             </p>
             <div className="btn-row">
@@ -200,23 +197,23 @@ export default function ShenzhenHealthJourney() {
       <section className="section dark">
         <div className="container">
           <div className="section-head" style={{ textAlign: 'center' }}>
-            <span className="eyebrow">Your Five Days</span>
+            <span className="eyebrow">Your five days</span>
             <h2>
               A sample <em>itinerary.</em>
             </h2>
             <p className="lead" style={{ margin: '0 auto' }}>
-              The exact schedule is confirmed once your group is set. Here is how a typical five-day
+              The exact schedule is confirmed once your group is set. Here's how a typical five-day
               Shenzhen Health Journey is structured.
             </p>
           </div>
           <ul className="itinerary" style={{ maxWidth: '760px', margin: '48px auto 0' }}>
             <li>
               <b>Day 1</b>
-              <span>Arrive in Shenzhen; private airport pickup to your five-star hotel, then a welcome briefing with your coordinator.</span>
+              <span>Arrive in Shenzhen. Private airport pickup to your five-star hotel, then a welcome briefing with your coordinator.</span>
             </li>
             <li>
               <b>Day 2</b>
-              <span>Premium health checkup, with private transfers. Afternoon city orientation with your guide.</span>
+              <span>Premium health checkup, with private transfers. An afternoon city orientation with your guide.</span>
             </li>
             <li>
               <b>Day 3</b>
@@ -224,7 +221,7 @@ export default function ShenzhenHealthJourney() {
             </li>
             <li>
               <b>Day 4</b>
-              <span>Enjoy a traditional Chinese wellness session, then free time to explore or rest.</span>
+              <span>A traditional Chinese wellness session, then free time to explore or rest.</span>
             </li>
             <li>
               <b>Day 5</b>
@@ -236,7 +233,7 @@ export default function ShenzhenHealthJourney() {
 
       <Cta
         title="Begin your Shenzhen Health Journey."
-        text="Travel China. Return Healthier. Book a free care coordination consultation. We reply within one business day and will walk you through every detail of the trip."
+        text="Travel China. Return Healthier. Book a free consultation. We reply within one business day and will walk you through every detail of the trip."
       />
     </>
   )
