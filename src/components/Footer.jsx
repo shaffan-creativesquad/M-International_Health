@@ -69,9 +69,10 @@ export default function Footer() {
                   Instagram: @m.international.health.inc
                 </a>
               </li>
-              {/* TODO: add M's Facebook page URL */}
               <li>
-                <a href="#">Facebook</a>
+                <a href="https://www.facebook.com/profile.php?id=61596264701815" target="_blank" rel="noopener">
+                  Facebook
+                </a>
               </li>
               {/* TODO: add M's TikTok profile URL */}
               <li>
