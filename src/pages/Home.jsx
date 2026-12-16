@@ -183,7 +183,7 @@ export default function Home() {
       <section className="section">
         <div className="container split">
           <img
-            src="/assets/img/3.jpg.jpeg"
+            src="/assets/img/3.jpg.jpg"
             alt="Private travel and lifestyle experiences in China"
             className="section-img"
           />
