@@ -1,6 +1,7 @@
 name = "m-international-health"
 pages_build_output_dir = "dist"
 compatibility_date = "2024-11-01"
+account_id = "26d91af6cf0b46f6d963b28b961e4e91"
 
 # After creating the D1 database with:
 #   wrangler d1 create m-global-health-blog
