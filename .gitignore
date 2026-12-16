@@ -2,3 +2,7 @@ node_modules
 dist
 .DS_Store
 client_review.md
+.env.local
+.env*.local
+m-international creds resend.png
+step.md

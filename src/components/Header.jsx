@@ -30,6 +30,7 @@ const NAV = [
   { label: 'Concierge', to: '/concierge' },
   { label: 'About', to: '/about' },
   { label: 'FAQ', to: '/faq' },
+  { label: 'Blog', to: '/blog' },
 ]
 
 export default function Header() {

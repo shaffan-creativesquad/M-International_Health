@@ -1,0 +1,12 @@
+name = "m-international-health"
+pages_build_output_dir = "dist"
+compatibility_date = "2024-11-01"
+
+# After creating the D1 database with:
+#   wrangler d1 create m-global-health-blog
+# replace the placeholder below with the real database_id from the output.
+
+[[d1_databases]]
+binding     = "DB"
+database_name = "m-global-health-blog"
+database_id = "40785e5b-0c0e-425b-b332-36ab39e0a075"

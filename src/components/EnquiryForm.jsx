@@ -1,5 +1,6 @@
+import { useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
-import { FORM_ENDPOINT, pushDataLayer } from '../lib/site'
+import { pushDataLayer } from '../lib/site'
 
 const INTERESTS = [
   ['Medical Second Opinion', 'medical-second-opinion'],
@@ -20,20 +21,38 @@ export default function EnquiryForm({
   compact = false,
 }) {
   const navigate = useNavigate()
+  const [submitting, setSubmitting] = useState(false)
+  const [submitError, setSubmitError] = useState('')
 
-  const onSubmit = (e) => {
+  const onSubmit = async (e) => {
+    e.preventDefault()
     const form = e.currentTarget
     if (!form.checkValidity()) return
-    const picked = form.querySelector("input[name='interest']:checked")
+
+    const data = Object.fromEntries(new FormData(form))
+
     pushDataLayer({
       event: 'form_submit_enquiry',
       form_name: name,
-      interest: picked ? picked.value : '',
-      country: form.country ? form.country.value : '',
+      interest: data.interest || '',
+      country: data.country || '',
     })
-    if (FORM_ENDPOINT.indexOf('YOUR_FORM_ENDPOINT') !== -1) {
-      e.preventDefault()
+
+    setSubmitting(true)
+    setSubmitError('')
+
+    try {
+      const res = await fetch('/api/send-email', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(data),
+      })
+
+      if (!res.ok) throw new Error('server error')
       navigate('/thank-you')
+    } catch {
+      setSubmitError('Something went wrong. Please try again or contact us directly.')
+      setSubmitting(false)
     }
   }
 
@@ -41,13 +60,7 @@ export default function EnquiryForm({
     <div className={dark ? 'form-card dark-form' : 'form-card'}>
       <span className="eyebrow">Free care coordination consultation</span>
       <h2 style={{ fontSize: '1.8rem', marginBottom: '22px' }}>{title}</h2>
-      <form
-        className="enquiry"
-        data-form-name={name}
-        action={FORM_ENDPOINT}
-        method="post"
-        onSubmit={onSubmit}
-      >
+      <form className="enquiry" data-form-name={name} onSubmit={onSubmit}>
         <div className="form-grid">
           <div className="field">
             <label htmlFor={`${name}-first`}>First name</label>
@@ -124,8 +137,11 @@ export default function EnquiryForm({
             </label>
           </div>
         </div>
-        <button className="btn" type="submit">
-          Request My Care Plan
+        {submitError && (
+          <p style={{ color: '#c0392b', marginBottom: '12px', fontSize: '0.9rem' }}>{submitError}</p>
+        )}
+        <button className="btn" type="submit" disabled={submitting}>
+          {submitting ? 'Sending…' : 'Request My Care Plan'}
         </button>
         <p className="form-note">
           Your request goes straight to our concierge team. This is a planning consultation about your

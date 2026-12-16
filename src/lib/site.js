@@ -2,10 +2,6 @@
 export const DOMAIN = 'https://minternationalhealthinc.com'
 export const INSTAGRAM = 'https://www.instagram.com/m.international.health.inc'
 
-// Set this to M's form handler (CRM, Formspree or similar). While it contains
-// "YOUR_FORM_ENDPOINT", forms only validate and go to the thank-you page, and no data is sent.
-export const FORM_ENDPOINT = 'YOUR_FORM_ENDPOINT'
-
 export const ORG_SCHEMA = {
   '@context': 'https://schema.org',
   '@type': 'Organization',
