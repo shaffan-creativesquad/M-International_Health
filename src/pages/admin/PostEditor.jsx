@@ -26,7 +26,7 @@ async function uploadToCloudinary(file) {
   return d.secure_url
 }
 
-const EMPTY = { title: '', slug: '', excerpt: '', content: '', cover_image_url: '', published: false }
+const EMPTY = { title: '', slug: '', excerpt: '', content: '', cover_image_url: '', seo_title: '', meta_description: '' }
 
 export default function PostEditor() {
   const navigate = useNavigate()
@@ -46,12 +46,13 @@ export default function PostEditor() {
     adminFetchPost(id)
       .then(p => {
         setForm({
-          title:           p.title           || '',
-          slug:            p.slug            || '',
-          excerpt:         p.excerpt         || '',
-          content:         p.content         || '',
-          cover_image_url: p.cover_image_url || '',
-          published:       !!p.published,
+          title:            p.title            || '',
+          slug:             p.slug             || '',
+          excerpt:          p.excerpt          || '',
+          content:          p.content          || '',
+          cover_image_url:  p.cover_image_url  || '',
+          seo_title:        p.seo_title        || '',
+          meta_description: p.meta_description || '',
         })
         setAutoSlug(false)
       })
@@ -180,20 +181,28 @@ export default function PostEditor() {
               </div>
 
               <div className="editor-panel">
-                <h3>Publish</h3>
-                <label className="editor-toggle">
+                <h3>SEO</h3>
+                <div className="field">
+                  <label>SEO Title</label>
                   <input
-                    type="checkbox"
-                    checked={form.published}
-                    onChange={e => set('published', e.target.checked)}
+                    value={form.seo_title}
+                    onChange={e => set('seo_title', e.target.value)}
+                    placeholder={form.title || 'Custom title for search engines…'}
+                    maxLength={60}
                   />
-                  Make post public
-                </label>
-                <p className="editor-hint" style={{ marginTop: 10 }}>
-                  {form.published
-                    ? `Visible at /blog/${form.slug || '…'}`
-                    : 'Saved as draft — not visible on the site.'}
-                </p>
+                  <p className="editor-hint">{form.seo_title.length}/60 characters</p>
+                </div>
+                <div className="field">
+                  <label>Meta Description</label>
+                  <textarea
+                    value={form.meta_description}
+                    onChange={e => set('meta_description', e.target.value)}
+                    placeholder="Short description for search engines…"
+                    rows={3}
+                    maxLength={160}
+                  />
+                  <p className="editor-hint">{form.meta_description.length}/160 characters</p>
+                </div>
               </div>
 
             </aside>

@@ -52,8 +52,8 @@ export default function BlogPost() {
   return (
     <>
       <Seo
-        title={`${post.title} | M Global Health`}
-        description={post.excerpt || ''}
+        title={`${post.seo_title || post.title} | M Global Health`}
+        description={post.meta_description || post.excerpt || ''}
         path={`/blog/${post.slug}`}
       />
 

@@ -8,6 +8,8 @@ CREATE TABLE IF NOT EXISTS posts (
   excerpt        TEXT,
   content        TEXT,
   cover_image_url TEXT,
+  seo_title      TEXT,
+  meta_description TEXT,
   published      INTEGER NOT NULL DEFAULT 0,
   published_at   TEXT,
   created_at     TEXT    NOT NULL DEFAULT (datetime('now')),

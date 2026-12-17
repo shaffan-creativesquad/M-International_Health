@@ -22,20 +22,18 @@ export async function onRequestPost({ request, env }) {
     return Response.json({ error: 'Unauthorized' }, { status: 401 })
   }
   try {
-    const { title, slug, excerpt, content, cover_image_url, published } = await request.json()
+    const { title, slug, excerpt, content, cover_image_url, seo_title, meta_description } = await request.json()
     if (!title?.trim() || !slug?.trim()) {
       return Response.json({ error: 'title and slug are required' }, { status: 400 })
     }
 
     const id = crypto.randomUUID()
     const now = new Date().toISOString()
-    const pub = published ? 1 : 0
-    const pubAt = published ? now : null
 
     await env.DB.prepare(
-      `INSERT INTO posts (id, title, slug, excerpt, content, cover_image_url, published, published_at, created_at, updated_at)
-       VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`
-    ).bind(id, title.trim(), slug.trim(), excerpt || null, content || null, cover_image_url || null, pub, pubAt, now, now).run()
+      `INSERT INTO posts (id, title, slug, excerpt, content, cover_image_url, seo_title, meta_description, published, published_at, created_at, updated_at)
+       VALUES (?, ?, ?, ?, ?, ?, ?, ?, 1, ?, ?, ?)`
+    ).bind(id, title.trim(), slug.trim(), excerpt || null, content || null, cover_image_url || null, seo_title || null, meta_description || null, now, now, now).run()
 
     const post = await env.DB.prepare('SELECT * FROM posts WHERE id = ?').bind(id).first()
     return Response.json(post, { status: 201 })
