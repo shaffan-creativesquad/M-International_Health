@@ -4,5 +4,6 @@ dist
 client_review.md
 .env.local
 .env*.local
+.dev.vars
 m-international creds resend.png
 step.md
