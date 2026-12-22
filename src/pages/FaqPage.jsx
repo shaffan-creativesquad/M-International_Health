@@ -86,8 +86,9 @@ export default function FaqPage() {
   return (
     <>
       <Seo
-        title="FAQ | M Global Health, Inc. | Your Private Concierge in China"
-        description="Answers to common questions about M's Business, Lifestyle and Health services in China: concierge, business visits, lifestyle experiences, medical coordination, visas, language support and pricing."
+        title="Medical Travel to China FAQs | M Global Health"
+        description="Answers to common questions about medical travel to China: costs, safety, visas, interpreters, clinics, travel and what happens after treatment."
+        keywords="medical tourism China FAQ"
         path="/faq"
         schema={SCHEMA}
       />

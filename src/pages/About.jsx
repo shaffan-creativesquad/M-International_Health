@@ -5,8 +5,9 @@ export default function About() {
   return (
     <>
       <Seo
-        title="About M Global Health, Inc. | Your Private Concierge in China"
-        description="M Global Health, Inc. is your private concierge in China — Business, Lifestyle and Health. A bilingual team arranging curated business connections, premium lifestyle experiences and world-class healthcare."
+        title="About M Global Health | Your Private Concierge in China"
+        description="M Global Health coordinates health, business and lifestyle journeys to China, connecting international patients with licensed partner providers."
+        keywords="M Global Health"
         path="/about"
       />
 

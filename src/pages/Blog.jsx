@@ -27,8 +27,9 @@ export default function Blog() {
   return (
     <>
       <Seo
-        title="Blog | M Global Health, Inc."
-        description="Insights, guides and updates from the M Global Health team on healthcare in China, medical travel and concierge services."
+        title="Medical Travel to China Blog & Guides | M Global Health"
+        description="Guides on health checkups, dental care and treatment in China: what to expect, how to plan your trip and tips for patients from the UK and Europe."
+        keywords="medical tourism China guide"
         path="/blog"
       />
 

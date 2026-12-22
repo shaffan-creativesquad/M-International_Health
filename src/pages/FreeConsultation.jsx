@@ -8,8 +8,9 @@ export default function FreeConsultation() {
   return (
     <>
       <Seo
-        title="Free Consultation | M Global Health, Inc."
-        description="Book a free consultation with M Global Health, Inc. Business, lifestyle or health: share a few details and we reply within one business day with clear next steps."
+        title="Free Consultation | Plan Your China Care | M Global Health"
+        description="Book a free consultation with M Global Health. Tell us what care you need and get a clear service plan and estimated costs before you travel."
+        keywords="free medical travel consultation"
         path="/free-consultation"
       />
 

@@ -62,8 +62,9 @@ export default function Home() {
   return (
     <>
       <Seo
-        title="M Global Health, Inc. | Your Private Concierge in China"
-        description="M Global Health, Inc. is your private concierge in China — Business, Lifestyle and Health. Curated business connections, premium lifestyle experiences and world-class healthcare, all arranged for you."
+        title="Medical Travel to China | Care Coordinated | M Global Health"
+        description="Health checkups, dental veneers and treatment in China with a bilingual coordinator, interpreter, five-star stays and a clear cost plan before you travel."
+        keywords="medical travel to China"
         path="/"
       />
 

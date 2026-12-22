@@ -12,11 +12,12 @@ function setMeta(attr, key, content) {
 }
 
 // Per-page title, description, canonical URL, Open Graph tags and structured data.
-export default function Seo({ title, description, path = '/', schema = [], noindex = false }) {
+export default function Seo({ title, description, keywords, path = '/', schema = [], noindex = false }) {
   useEffect(() => {
     const url = DOMAIN + path
     document.title = title
     setMeta('name', 'description', description)
+    if (keywords) setMeta('name', 'keywords', keywords)
     setMeta('name', 'robots', noindex ? 'noindex, nofollow' : 'index, follow')
     setMeta('property', 'og:title', title)
     setMeta('property', 'og:description', description)

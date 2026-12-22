@@ -7,8 +7,9 @@ export default function DentalVeneers() {
   return (
     <>
       <Seo
-        title="Dental Veneers in China | Coordinated Dental Care | M Global Health, Inc."
-        description="Dental veneers in China with licensed partner clinics. Consultation, visits, interpreter, hotel and transfers coordinated around your travel dates by M."
+        title="Dental Veneers in China | Licensed Clinics | M Global Health"
+        description="Get dental veneers in China at licensed partner clinics. A bilingual coordinator plans your treatment, stay and transfers, with costs shared upfront."
+        keywords="dental veneers in China"
         path="/dental-veneers"
       />
 

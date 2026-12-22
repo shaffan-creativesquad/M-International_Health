@@ -7,8 +7,9 @@ export default function Concierge() {
   return (
     <>
       <Seo
-        title="Private Concierge in China | Business, Lifestyle & Health | M Global Health, Inc."
-        description="Private airport pickup, five-star accommodation, curated business and lifestyle itineraries, and a dedicated bilingual coordinator. M Global Health, Inc. arranges everything."
+        title="Private Medical Concierge in China | M Global Health"
+        description="Your private concierge in China: bilingual coordinator, interpreter, five-star hotels and private transfers, so you can focus on your care."
+        keywords="medical concierge China"
         path="/concierge"
       />
 

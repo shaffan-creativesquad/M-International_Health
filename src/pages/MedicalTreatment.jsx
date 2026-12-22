@@ -6,8 +6,9 @@ export default function MedicalTreatment() {
   return (
     <>
       <Seo
-        title="Medical Treatment in China | Specialist Referrals | M Global Health, Inc."
-        description="Send your medical records for review by qualified providers in China. M coordinates appointments, interpreters, travel and your stay around the treatment plan."
+        title="Medical Treatment in China for International Patients"
+        description="Medical treatment in China with licensed partner providers, interpreter support and full travel coordination for patients from the UK, Ireland and EU."
+        keywords="medical treatment in China"
         path="/medical-treatment"
       />
 

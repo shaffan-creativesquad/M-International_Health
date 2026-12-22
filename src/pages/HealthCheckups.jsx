@@ -7,8 +7,9 @@ export default function HealthCheckups() {
   return (
     <>
       <Seo
-        title="Health Checkups in China | Comprehensive Screening | M Global Health, Inc."
-        description="Comprehensive health checkups at partner hospitals in China, with results explained in English. M coordinates appointments, interpreters, hotel and transfers."
+        title="Full Health Checkup in China | M Global Health"
+        description="Book a full-body health checkup in China at licensed partner clinics. Interpreter support, private transfers and a clear price before you travel."
+        keywords="health checkup in China"
         path="/health-checkups"
       />
 

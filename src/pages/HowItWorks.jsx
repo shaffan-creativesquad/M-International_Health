@@ -5,8 +5,9 @@ export default function HowItWorks() {
   return (
     <>
       <Seo
-        title="How It Works | Private Concierge in China | M Global Health, Inc."
-        description="Five clear steps from your first enquiry to your return home — business, lifestyle or health. Free consultation, matched partners, clear plan and quote, full on-the-ground support, and follow-up."
+        title="How Medical Travel to China Works | M Global Health"
+        description="From your free consultation to your flight home: see each step of your China care journey, from service plan and costs to treatment and aftercare."
+        keywords="how medical tourism works"
         path="/how-it-works"
       />
 
