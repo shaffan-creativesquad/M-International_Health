@@ -5,14 +5,18 @@ import Seo from '../components/Seo'
 import { Cta, Faq } from '../components/Blocks'
 import { fetchPost } from '../lib/api'
 
-function clImg(url, w = 1200, h = 500) {
+function clImg(url, w = 900, h = 500) {
   if (!url) return null
   return url.replace('/upload/', `/upload/w_${w},h_${h},c_fill,q_auto,f_auto/`)
 }
 
+function fmtDate(s) {
+  if (!s) return ''
+  return new Date(s).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })
+}
+
 // Splits markdown into plain sections and FAQ accordion sections.
-// FAQ section starts with: ## FAQ  (or ## Frequently Asked Questions)
-// Each question is a ### heading, answer is the following paragraphs.
+// FAQ section: ## FAQ heading, each Q is ### heading, answer is following paragraphs.
 function splitForFaq(content) {
   if (!content) return []
   const lines = content.split('\n')
@@ -79,11 +83,6 @@ function PostContent({ content }) {
   )
 }
 
-function fmtDate(s) {
-  if (!s) return ''
-  return new Date(s).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })
-}
-
 export default function BlogPost() {
   const { slug } = useParams()
   const [post, setPost] = useState(null)
@@ -127,30 +126,39 @@ export default function BlogPost() {
       />
 
       <article>
-        {post.cover_image_url && (
-          <div className="blog-post-hero">
-            <img src={clImg(post.cover_image_url)} alt={post.title} className="blog-post-cover" />
-          </div>
-        )}
-
         <div className="container">
           <div className="blog-post-wrap">
+
+            {/* Meta row */}
             <div className="blog-post-meta">
-              <Link to="/blog" className="crumbs" style={{ textDecoration: 'none' }}>
-                ← Blog
-              </Link>
-              <span className="eyebrow" style={{ margin: 0 }}>{fmtDate(post.published_at)}</span>
+              <Link to="/blog" className="blog-back-link">← Blog</Link>
+              <span className="blog-post-date">{fmtDate(post.published_at)}</span>
             </div>
 
+            {/* Title */}
             <h1 className="blog-post-title">{post.title}</h1>
 
+            {/* Excerpt */}
             {post.excerpt && (
               <p className="blog-post-excerpt">{post.excerpt}</p>
             )}
 
+            {/* Cover image — contained, not a banner */}
+            {post.cover_image_url && (
+              <div className="blog-post-img-wrap">
+                <img
+                  src={clImg(post.cover_image_url)}
+                  alt={post.title}
+                  className="blog-post-img"
+                />
+              </div>
+            )}
+
+            {/* Body */}
             <div className="prose">
               <PostContent content={post.content} />
             </div>
+
           </div>
         </div>
       </article>
