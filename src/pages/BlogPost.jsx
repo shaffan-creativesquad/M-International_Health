@@ -15,6 +15,13 @@ function fmtDate(s) {
   return new Date(s).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })
 }
 
+// Extract author from <!-- author: Name --> comment and return clean content
+function extractAuthor(raw) {
+  if (!raw) return { author: null, content: raw }
+  const m = raw.match(/^<!--\s*author:\s*(.+?)\s*-->\n*/i)
+  return m ? { author: m[1], content: raw.slice(m[0].length) } : { author: null, content: raw }
+}
+
 // Splits markdown into plain sections and FAQ accordion sections.
 // FAQ section: ## FAQ heading, each Q is ### heading, answer is following paragraphs.
 function splitForFaq(content) {
@@ -155,9 +162,17 @@ export default function BlogPost() {
             )}
 
             {/* Body */}
-            <div className="prose">
-              <PostContent content={post.content} />
-            </div>
+            {(() => {
+              const { author, content } = extractAuthor(post.content)
+              return (
+                <>
+                  {author && <p className="blog-post-author">By {author}</p>}
+                  <div className="prose">
+                    <PostContent content={content} />
+                  </div>
+                </>
+              )
+            })()}
 
           </div>
         </div>
