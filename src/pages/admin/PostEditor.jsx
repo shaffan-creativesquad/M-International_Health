@@ -100,12 +100,32 @@ function markdownToBlocks(markdown) {
   return { author, blocks }
 }
 
-// Detect internal links in content (markdown links + bare /paths)
-function detectInternalLinks(text) {
-  const found = new Set()
-  for (const m of text.matchAll(/\[([^\]]+)\]\((\/[^)]+)\)/g)) found.add(m[2])
-  for (const m of text.matchAll(/(?<![(\w])(\/[a-z][a-z0-9\-/]*)/g)) found.add(m[1])
-  return [...found]
+// Detect links in pasted/typed content:
+// - markdown links [text](url) — internal (/path) and external (https://)
+// - bare relative paths /page-slug after whitespace or line start
+// - bare https:// URLs
+function detectLinks(text) {
+  const internal = new Set()
+  const external = new Set()
+
+  // Markdown-style links: [text](url)
+  for (const m of text.matchAll(/\[([^\]]+)\]\(([^)]+)\)/g)) {
+    const url = m[2].trim()
+    if (url.startsWith('/')) internal.add(url)
+    else if (/^https?:\/\//i.test(url)) external.add(url)
+  }
+
+  // Bare relative paths — after space, newline, punctuation or line start
+  for (const m of text.matchAll(/(?:^|[\s"'(,;:>])(\/[a-z][a-z0-9\-/_#?]*)/gim)) {
+    internal.add(m[1])
+  }
+
+  // Bare https:// URLs
+  for (const m of text.matchAll(/(?:^|[\s"'(,;])(https?:\/\/[^\s)"'>,]+)/gim)) {
+    external.add(m[1])
+  }
+
+  return { internal: [...internal], external: [...external] }
 }
 
 // ── Toolbar helpers ───────────────────────────────────────────────────────────
@@ -131,7 +151,7 @@ function prefixCurrentLine(el, prefix) {
 
 function SectionBlock({ block, onChange, onDelete }) {
   const taRef = useRef(null)
-  const links = detectInternalLinks(block.content || '')
+  const { internal, external } = detectLinks(block.content || '')
 
   function applyWrap(before, after = '') {
     const el = taRef.current; if (!el) return
@@ -185,10 +205,20 @@ function SectionBlock({ block, onChange, onDelete }) {
         rows={9}
       />
 
-      {links.length > 0 && (
+      {(internal.length > 0 || external.length > 0) && (
         <div className="block-links">
-          <span>Internal links detected:</span>
-          {links.map(l => <code key={l}>{l}</code>)}
+          {internal.length > 0 && (
+            <>
+              <span>Internal:</span>
+              {internal.map(l => <code key={l}>{l}</code>)}
+            </>
+          )}
+          {external.length > 0 && (
+            <>
+              <span style={{ marginLeft: internal.length ? 8 : 0 }}>External:</span>
+              {external.map(l => <code key={l} style={{ background: '#e8f5e9', color: '#2e7d32' }}>{l}</code>)}
+            </>
+          )}
         </div>
       )}
     </div>
