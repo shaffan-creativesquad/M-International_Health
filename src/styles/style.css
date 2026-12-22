@@ -179,6 +179,8 @@ p{margin:0 0 1em}
 .faq-a p{margin:0;padding:0 24px 20px;color:var(--body);line-height:1.7;border-top:1px solid var(--line)}
 .faq-group{margin-top:48px}
 .faq-group h2{font-size:1.7rem;margin-bottom:20px}
+.post-faq{margin:2em 0}
+.post-faq h2{font-family:var(--serif);font-size:1.9rem;color:var(--ink);font-weight:500;margin:0 0 20px}
 
 /* Forms */
 .form-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:38px;box-shadow:var(--shadow)}
@@ -312,8 +314,8 @@ p{margin:0 0 1em}
 .blog-empty{text-align:center;padding:64px 0;color:var(--body);font-size:1.1rem}
 
 /* ─── Blog post ─────────────────────────────────────────────────────────── */
-.blog-post-hero{max-height:520px;overflow:hidden}
-.blog-post-cover{width:100%;max-height:520px;object-fit:cover;display:block}
+.blog-post-hero{max-height:380px;overflow:hidden;border-radius:0 0 var(--radius) var(--radius)}
+.blog-post-cover{width:100%;max-height:380px;object-fit:cover;display:block}
 .blog-post-wrap{max-width:780px;margin:0 auto;padding:52px 0 80px}
 .blog-post-meta{display:flex;align-items:center;gap:16px;margin-bottom:14px;flex-wrap:wrap}
 .blog-post-title{font-size:clamp(2rem,4vw,3.2rem);margin:0 0 20px}

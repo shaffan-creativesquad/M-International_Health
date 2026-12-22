@@ -2,12 +2,81 @@ import { useState, useEffect } from 'react'
 import { useParams, Link } from 'react-router-dom'
 import ReactMarkdown from 'react-markdown'
 import Seo from '../components/Seo'
-import { Cta } from '../components/Blocks'
+import { Cta, Faq } from '../components/Blocks'
 import { fetchPost } from '../lib/api'
 
-function clImg(url, w = 1200, h = 630) {
+function clImg(url, w = 1200, h = 500) {
   if (!url) return null
   return url.replace('/upload/', `/upload/w_${w},h_${h},c_fill,q_auto,f_auto/`)
+}
+
+// Splits markdown into plain sections and FAQ accordion sections.
+// FAQ section starts with: ## FAQ  (or ## Frequently Asked Questions)
+// Each question is a ### heading, answer is the following paragraphs.
+function splitForFaq(content) {
+  if (!content) return []
+  const lines = content.split('\n')
+  const parts = []
+  let mdLines = []
+  let i = 0
+
+  while (i < lines.length) {
+    const line = lines[i]
+
+    if (/^##(?!#)\s+(faq|frequently asked questions)/i.test(line)) {
+      if (mdLines.length) {
+        parts.push({ type: 'md', text: mdLines.join('\n') })
+        mdLines = []
+      }
+      i++
+      const items = []
+
+      while (i < lines.length) {
+        if (/^##(?!#)/.test(lines[i])) break
+
+        if (/^###\s/.test(lines[i])) {
+          const q = lines[i].replace(/^#+\s*/, '').trim()
+          i++
+          const aLines = []
+          while (i < lines.length && !/^##/.test(lines[i])) {
+            aLines.push(lines[i])
+            i++
+          }
+          const a = aLines.join('\n').trim()
+          if (q && a) items.push([q, a])
+          continue
+        }
+        i++
+      }
+
+      if (items.length) parts.push({ type: 'faq', items })
+      continue
+    }
+
+    mdLines.push(line)
+    i++
+  }
+
+  if (mdLines.length) parts.push({ type: 'md', text: mdLines.join('\n') })
+  return parts
+}
+
+function PostContent({ content }) {
+  const parts = splitForFaq(content)
+  return (
+    <>
+      {parts.map((part, i) =>
+        part.type === 'faq'
+          ? (
+            <div key={i} className="post-faq">
+              <h2>FAQ</h2>
+              <Faq items={part.items} />
+            </div>
+          )
+          : <ReactMarkdown key={i}>{part.text}</ReactMarkdown>
+      )}
+    </>
+  )
 }
 
 function fmtDate(s) {
@@ -80,7 +149,7 @@ export default function BlogPost() {
             )}
 
             <div className="prose">
-              <ReactMarkdown>{post.content || ''}</ReactMarkdown>
+              <PostContent content={post.content} />
             </div>
           </div>
         </div>
