@@ -169,10 +169,14 @@ function SectionBlock({ block, onChange, onDelete }) {
 
   function insertLink() {
     const el = taRef.current; if (!el) return
+    const { selectionStart: s, selectionEnd: e, value } = el
     const url = window.prompt('URL (e.g. /blog/post-slug or https://…):')
     if (!url) return
-    const selected = el.value.slice(el.selectionStart, el.selectionEnd) || 'link text'
-    applyWrap(`[${selected}](`, `${url})`)
+    const selected = value.slice(s, e) || 'link text'
+    const insert = `[${selected}](${url})`
+    const newVal = value.slice(0, s) + insert + value.slice(e)
+    onChange({ ...block, content: newVal })
+    requestAnimationFrame(() => { el.focus(); el.setSelectionRange(s, s + insert.length) })
   }
 
   return (
