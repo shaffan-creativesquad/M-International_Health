@@ -60,7 +60,6 @@ export default function AdminDashboard() {
               <thead>
                 <tr>
                   <th>Title</th>
-                  <th>Status</th>
                   <th>Date</th>
                   <th>Actions</th>
                 </tr>
@@ -68,17 +67,12 @@ export default function AdminDashboard() {
               <tbody>
                 {posts.length === 0 && (
                   <tr className="admin-empty-row">
-                    <td colSpan={4}>No posts yet. Create your first one!</td>
+                    <td colSpan={3}>No posts yet. Create your first one!</td>
                   </tr>
                 )}
                 {posts.map(post => (
                   <tr key={post.id}>
                     <td className="admin-col-title">{post.title}</td>
-                    <td>
-                      <span className={`admin-badge ${post.published ? 'pub' : 'draft'}`}>
-                        {post.published ? 'Published' : 'Draft'}
-                      </span>
-                    </td>
                     <td>{fmtDate(post.published_at || post.created_at)}</td>
                     <td>
                       <div className="admin-col-actions">

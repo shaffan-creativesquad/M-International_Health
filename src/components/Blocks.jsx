@@ -1,3 +1,4 @@
+import { useState } from 'react'
 import { Link } from 'react-router-dom'
 
 export function Crumbs({ items }) {
@@ -107,13 +108,23 @@ export function Journey() {
 }
 
 export function Faq({ items }) {
+  const [open, setOpen] = useState(null)
   return (
     <div className="faq">
-      {items.map(([q, a]) => (
-        <details key={q}>
-          <summary>{q}</summary>
-          <p>{a}</p>
-        </details>
+      {items.map(([q, a], i) => (
+        <div key={q} className={`faq-item${open === i ? ' open' : ''}`}>
+          <button
+            className="faq-q"
+            onClick={() => setOpen(open === i ? null : i)}
+            aria-expanded={open === i}
+          >
+            <span>{q}</span>
+            <span className="faq-icon" aria-hidden="true">{open === i ? '−' : '+'}</span>
+          </button>
+          <div className="faq-a">
+            <p>{a}</p>
+          </div>
+        </div>
       ))}
     </div>
   )

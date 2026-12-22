@@ -133,17 +133,15 @@ async function handleAdminCreatePost(request, env) {
     return Response.json({ error: 'Unauthorized' }, { status: 401 })
   }
   try {
-    const { title, slug, excerpt, content, cover_image_url, published } = await request.json()
+    const { title, slug, excerpt, content, cover_image_url, seo_title, meta_description } = await request.json()
     if (!title?.trim() || !slug?.trim()) {
       return Response.json({ error: 'title and slug are required' }, { status: 400 })
     }
     const id = crypto.randomUUID()
     const now = new Date().toISOString()
-    const pub = published ? 1 : 0
-    const pubAt = published ? now : null
     await env.DB.prepare(
-      `INSERT INTO posts (id, title, slug, excerpt, content, cover_image_url, published, published_at, created_at, updated_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`
-    ).bind(id, title.trim(), slug.trim(), excerpt || null, content || null, cover_image_url || null, pub, pubAt, now, now).run()
+      `INSERT INTO posts (id, title, slug, excerpt, content, cover_image_url, seo_title, meta_description, published, published_at, created_at, updated_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, 1, ?, ?, ?)`
+    ).bind(id, title.trim(), slug.trim(), excerpt || null, content || null, cover_image_url || null, seo_title || null, meta_description || null, now, now, now).run()
     const post = await env.DB.prepare('SELECT * FROM posts WHERE id = ?').bind(id).first()
     return Response.json(post, { status: 201 })
   } catch (err) {
@@ -165,18 +163,17 @@ async function handleAdminUpdatePost(request, env, id) {
     return Response.json({ error: 'Unauthorized' }, { status: 401 })
   }
   try {
-    const { title, slug, excerpt, content, cover_image_url, published } = await request.json()
+    const { title, slug, excerpt, content, cover_image_url, seo_title, meta_description } = await request.json()
     if (!title?.trim() || !slug?.trim()) {
       return Response.json({ error: 'title and slug are required' }, { status: 400 })
     }
-    const current = await env.DB.prepare('SELECT published, published_at FROM posts WHERE id = ?').bind(id).first()
+    const current = await env.DB.prepare('SELECT published_at FROM posts WHERE id = ?').bind(id).first()
     if (!current) return Response.json({ error: 'Not found' }, { status: 404 })
-    const pub = published ? 1 : 0
-    const pubAt = published && !current.published ? new Date().toISOString() : current.published_at
+    const pubAt = current.published_at || new Date().toISOString()
     const now = new Date().toISOString()
     await env.DB.prepare(
-      `UPDATE posts SET title=?, slug=?, excerpt=?, content=?, cover_image_url=?, published=?, published_at=?, updated_at=? WHERE id=?`
-    ).bind(title.trim(), slug.trim(), excerpt || null, content || null, cover_image_url || null, pub, pubAt, now, id).run()
+      `UPDATE posts SET title=?, slug=?, excerpt=?, content=?, cover_image_url=?, seo_title=?, meta_description=?, published=1, published_at=?, updated_at=? WHERE id=?`
+    ).bind(title.trim(), slug.trim(), excerpt || null, content || null, cover_image_url || null, seo_title || null, meta_description || null, pubAt, now, id).run()
     const post = await env.DB.prepare('SELECT * FROM posts WHERE id = ?').bind(id).first()
     return Response.json(post)
   } catch (err) {
